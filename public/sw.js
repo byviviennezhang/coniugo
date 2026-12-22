@@ -23,6 +23,6 @@ async function respond(request,url,event){
 }
 self.addEventListener('fetch',event=>{
  const url=new URL(event.request.url);
- if(event.request.method!=='GET'||url.origin!==self.location.origin||url.pathname.includes('/api/')||['/health','/version.json','/sw.js'].includes(url.pathname))return;
+ if(event.request.method!=='GET'||url.origin!==self.location.origin||/\/catalog-[a-f0-9]{64}\.json$/.test(url.pathname)||url.pathname.includes('/api/')||['/health','/version.json','/sw.js'].includes(url.pathname))return;
  event.respondWith(respond(event.request,url,event));
 });
