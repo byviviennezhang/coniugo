@@ -6,7 +6,7 @@ function retry(message) {
   startup.querySelector('button').hidden = false;
 }
 startup?.querySelector('button').addEventListener('click', () => location.reload());
-const slow = setTimeout(() => retry('Still opening…'), 8000);
+const slow = setTimeout(() => { if (startup?.querySelector('p')?.textContent === 'Opening…') retry('Still opening…'); }, 8000);
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
 const moduleURL = new URL('./app.js', import.meta.url);
 moduleURL.searchParams.set('v', __APP_VERSION__);

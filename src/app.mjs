@@ -426,10 +426,13 @@ function openVerb(id) {
       )}</tbody></table><div class="dialog-actions"><button class="primary" data-practice-verb="${id}" ${Object.values(v.forms).some(a => a.some(Boolean)) ? "" : "disabled"}>Study</button><button class="secondary" data-toggle-verb="${id}">${state.settings.studyMode === "auto" ? (state.settings.priorityVerbs.includes(v.id) ? "Prioritized" : "Prioritize") : (state.settings.verbs.includes(v.id) ? "Remove" : "Add")}</button></div><details class="note"><summary>Details</summary><p>Participle: <span lang="it">${escape(v.participle || "—")}</span><br>Auxiliary: <span lang="it">${escape(v.aux || "—")}</span></p><a href="${v.source}" target="_blank" rel="noreferrer">Dictionary ↗</a>${state.settings.studyMode === "auto" ? `<button class="setting-row" data-pause-verb="${id}">${state.settings.pausedVerbs.includes(id) ? "Resume" : "Pause"} ${icon("arrow")}</button>` : ""}</details>`,
   );
 }
+function guideExample({ example, translation }) {
+  return `<div class="example-block"><p lang="it">${escape(example)}</p><span>${escape(translation)}</span></div>`;
+}
 function openTense(id) {
   const t = tenses[id];
   openDialog(
-    `<h2>${t.label}</h2><p>${t.description}</p><div class="example-block"><p lang="it">${t.example}</p><span>${t.translation}</span></div><button class="primary full" data-practice-tense="${id}">Study</button>`,
+    `<h2>${t.label}</h2><p>${t.description}</p>${guideExample(t)}${t.followUp ? `<details class="settings-detail" style="margin-bottom: 20px"><summary>One condition…</summary>${guideExample(t.followUp)}</details>` : ""}<button class="primary full" data-practice-tense="${id}">Study</button>`,
   );
 }
 let settingsVerbDraft = new Set(), settingsVerbSearch = "", settingsVerbLimit = 60, settingsCustomTenses = [], settingsDraftLevel = "custom";
