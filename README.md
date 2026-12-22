@@ -113,3 +113,11 @@ Italian forms were cross-checked against the existing ItaloVerse Morph-it! verb 
 ## Project attribution
 
 Coniugo was created by **Vivienne Zhang**. The demo uses *Pomeriggio a Roma* generated with Eleven Music and Italian pronunciation from NVIDIA MagpieTTS (Sofia). The music is subject to [ElevenLabs Music Terms](https://elevenlabs.io/music-terms).
+
+## Documentation license
+
+**Coniugo project documentation © Vivienne Zhang** is licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
+
+This license covers Vivienne Zhang’s original text in this README and the [A2 guide](docs/A2-GUIDE.md). When sharing or adapting it, credit Vivienne Zhang, link to [Coniugo](https://github.com/viviennezhangx/coniugo) and the license, and indicate any changes. Share adaptations under the same or a compatible license.
+
+This notice excludes app code, artwork, the demo, audio and third-party contributions. The verb bank retains its [separate attribution and license](data/CATALOG-LICENSE.md).
