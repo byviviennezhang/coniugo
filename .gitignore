@@ -1,0 +1,13 @@
+node_modules/
+private/
+dist/
+build-ios/
+.expo/
+.env
+.env.*
+.DS_Store
+*.sqlite*
+*.db*
+*.log
+*.wav
+__pycache__/

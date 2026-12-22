@@ -1,0 +1,22 @@
+{
+  "name": "coniugo",
+  "version": "1.6.2",
+  "private": true,
+  "type": "module",
+  "description": "Coniugo — Italian conjugation practice for A2, B1 and custom study",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:data": "python3 scripts/build-catalog.py --check"
+  },
+  "dependencies": {
+    "ts-fsrs": "5.4.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
