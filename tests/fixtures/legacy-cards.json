@@ -1,0 +1,4470 @@
+{
+  "essere:presente:0": [
+    "sono"
+  ],
+  "essere:presente:1": [
+    "sei"
+  ],
+  "essere:presente:2": [
+    "è"
+  ],
+  "essere:presente:3": [
+    "siamo"
+  ],
+  "essere:presente:4": [
+    "siete"
+  ],
+  "essere:presente:5": [
+    "sono"
+  ],
+  "essere:passato:0": [
+    "sono stato",
+    "sono stata"
+  ],
+  "essere:passato:1": [
+    "sei stato",
+    "sei stata"
+  ],
+  "essere:passato:2": [
+    "è stato",
+    "è stata"
+  ],
+  "essere:passato:3": [
+    "siamo stati",
+    "siamo state"
+  ],
+  "essere:passato:4": [
+    "siete stati",
+    "siete state"
+  ],
+  "essere:passato:5": [
+    "sono stati",
+    "sono state"
+  ],
+  "essere:imperfetto:0": [
+    "ero"
+  ],
+  "essere:imperfetto:1": [
+    "eri"
+  ],
+  "essere:imperfetto:2": [
+    "era"
+  ],
+  "essere:imperfetto:3": [
+    "eravamo"
+  ],
+  "essere:imperfetto:4": [
+    "eravate"
+  ],
+  "essere:imperfetto:5": [
+    "erano"
+  ],
+  "essere:futuro:0": [
+    "sarò"
+  ],
+  "essere:futuro:1": [
+    "sarai"
+  ],
+  "essere:futuro:2": [
+    "sarà"
+  ],
+  "essere:futuro:3": [
+    "saremo"
+  ],
+  "essere:futuro:4": [
+    "sarete"
+  ],
+  "essere:futuro:5": [
+    "saranno"
+  ],
+  "essere:condizionale:0": [
+    "sarei"
+  ],
+  "essere:condizionale:1": [
+    "saresti"
+  ],
+  "essere:condizionale:2": [
+    "sarebbe"
+  ],
+  "essere:condizionale:3": [
+    "saremmo"
+  ],
+  "essere:condizionale:4": [
+    "sareste"
+  ],
+  "essere:condizionale:5": [
+    "sarebbero"
+  ],
+  "essere:imperativo:1": [
+    "sii"
+  ],
+  "essere:imperativo:2": [
+    "sia"
+  ],
+  "essere:imperativo:3": [
+    "siamo"
+  ],
+  "essere:imperativo:4": [
+    "siate"
+  ],
+  "essere:imperativo:5": [
+    "siano"
+  ],
+  "essere:congiuntivo:0": [
+    "sia"
+  ],
+  "essere:congiuntivo:1": [
+    "sia"
+  ],
+  "essere:congiuntivo:2": [
+    "sia"
+  ],
+  "essere:congiuntivo:3": [
+    "siamo"
+  ],
+  "essere:congiuntivo:4": [
+    "siate"
+  ],
+  "essere:congiuntivo:5": [
+    "siano"
+  ],
+  "avere:presente:0": [
+    "ho"
+  ],
+  "avere:presente:1": [
+    "hai"
+  ],
+  "avere:presente:2": [
+    "ha"
+  ],
+  "avere:presente:3": [
+    "abbiamo"
+  ],
+  "avere:presente:4": [
+    "avete"
+  ],
+  "avere:presente:5": [
+    "hanno"
+  ],
+  "avere:passato:0": [
+    "ho avuto"
+  ],
+  "avere:passato:1": [
+    "hai avuto"
+  ],
+  "avere:passato:2": [
+    "ha avuto"
+  ],
+  "avere:passato:3": [
+    "abbiamo avuto"
+  ],
+  "avere:passato:4": [
+    "avete avuto"
+  ],
+  "avere:passato:5": [
+    "hanno avuto"
+  ],
+  "avere:imperfetto:0": [
+    "avevo"
+  ],
+  "avere:imperfetto:1": [
+    "avevi"
+  ],
+  "avere:imperfetto:2": [
+    "aveva"
+  ],
+  "avere:imperfetto:3": [
+    "avevamo"
+  ],
+  "avere:imperfetto:4": [
+    "avevate"
+  ],
+  "avere:imperfetto:5": [
+    "avevano"
+  ],
+  "avere:futuro:0": [
+    "avrò"
+  ],
+  "avere:futuro:1": [
+    "avrai"
+  ],
+  "avere:futuro:2": [
+    "avrà"
+  ],
+  "avere:futuro:3": [
+    "avremo"
+  ],
+  "avere:futuro:4": [
+    "avrete"
+  ],
+  "avere:futuro:5": [
+    "avranno"
+  ],
+  "avere:condizionale:0": [
+    "avrei"
+  ],
+  "avere:condizionale:1": [
+    "avresti"
+  ],
+  "avere:condizionale:2": [
+    "avrebbe"
+  ],
+  "avere:condizionale:3": [
+    "avremmo"
+  ],
+  "avere:condizionale:4": [
+    "avreste"
+  ],
+  "avere:condizionale:5": [
+    "avrebbero"
+  ],
+  "avere:imperativo:1": [
+    "abbi"
+  ],
+  "avere:imperativo:2": [
+    "abbia"
+  ],
+  "avere:imperativo:3": [
+    "abbiamo"
+  ],
+  "avere:imperativo:4": [
+    "abbiate"
+  ],
+  "avere:imperativo:5": [
+    "abbiano"
+  ],
+  "avere:congiuntivo:0": [
+    "abbia"
+  ],
+  "avere:congiuntivo:1": [
+    "abbia"
+  ],
+  "avere:congiuntivo:2": [
+    "abbia"
+  ],
+  "avere:congiuntivo:3": [
+    "abbiamo"
+  ],
+  "avere:congiuntivo:4": [
+    "abbiate"
+  ],
+  "avere:congiuntivo:5": [
+    "abbiano"
+  ],
+  "parlare:presente:0": [
+    "parlo"
+  ],
+  "parlare:presente:1": [
+    "parli"
+  ],
+  "parlare:presente:2": [
+    "parla"
+  ],
+  "parlare:presente:3": [
+    "parliamo"
+  ],
+  "parlare:presente:4": [
+    "parlate"
+  ],
+  "parlare:presente:5": [
+    "parlano"
+  ],
+  "parlare:passato:0": [
+    "ho parlato"
+  ],
+  "parlare:passato:1": [
+    "hai parlato"
+  ],
+  "parlare:passato:2": [
+    "ha parlato"
+  ],
+  "parlare:passato:3": [
+    "abbiamo parlato"
+  ],
+  "parlare:passato:4": [
+    "avete parlato"
+  ],
+  "parlare:passato:5": [
+    "hanno parlato"
+  ],
+  "parlare:imperfetto:0": [
+    "parlavo"
+  ],
+  "parlare:imperfetto:1": [
+    "parlavi"
+  ],
+  "parlare:imperfetto:2": [
+    "parlava"
+  ],
+  "parlare:imperfetto:3": [
+    "parlavamo"
+  ],
+  "parlare:imperfetto:4": [
+    "parlavate"
+  ],
+  "parlare:imperfetto:5": [
+    "parlavano"
+  ],
+  "parlare:futuro:0": [
+    "parlerò"
+  ],
+  "parlare:futuro:1": [
+    "parlerai"
+  ],
+  "parlare:futuro:2": [
+    "parlerà"
+  ],
+  "parlare:futuro:3": [
+    "parleremo"
+  ],
+  "parlare:futuro:4": [
+    "parlerete"
+  ],
+  "parlare:futuro:5": [
+    "parleranno"
+  ],
+  "parlare:condizionale:0": [
+    "parlerei"
+  ],
+  "parlare:condizionale:1": [
+    "parleresti"
+  ],
+  "parlare:condizionale:2": [
+    "parlerebbe"
+  ],
+  "parlare:condizionale:3": [
+    "parleremmo"
+  ],
+  "parlare:condizionale:4": [
+    "parlereste"
+  ],
+  "parlare:condizionale:5": [
+    "parlerebbero"
+  ],
+  "parlare:imperativo:1": [
+    "parla"
+  ],
+  "parlare:imperativo:2": [
+    "parli"
+  ],
+  "parlare:imperativo:3": [
+    "parliamo"
+  ],
+  "parlare:imperativo:4": [
+    "parlate"
+  ],
+  "parlare:imperativo:5": [
+    "parlino"
+  ],
+  "parlare:congiuntivo:0": [
+    "parli"
+  ],
+  "parlare:congiuntivo:1": [
+    "parli"
+  ],
+  "parlare:congiuntivo:2": [
+    "parli"
+  ],
+  "parlare:congiuntivo:3": [
+    "parliamo"
+  ],
+  "parlare:congiuntivo:4": [
+    "parliate"
+  ],
+  "parlare:congiuntivo:5": [
+    "parlino"
+  ],
+  "credere:presente:0": [
+    "credo"
+  ],
+  "credere:presente:1": [
+    "credi"
+  ],
+  "credere:presente:2": [
+    "crede"
+  ],
+  "credere:presente:3": [
+    "crediamo"
+  ],
+  "credere:presente:4": [
+    "credete"
+  ],
+  "credere:presente:5": [
+    "credono"
+  ],
+  "credere:passato:0": [
+    "ho creduto"
+  ],
+  "credere:passato:1": [
+    "hai creduto"
+  ],
+  "credere:passato:2": [
+    "ha creduto"
+  ],
+  "credere:passato:3": [
+    "abbiamo creduto"
+  ],
+  "credere:passato:4": [
+    "avete creduto"
+  ],
+  "credere:passato:5": [
+    "hanno creduto"
+  ],
+  "credere:imperfetto:0": [
+    "credevo"
+  ],
+  "credere:imperfetto:1": [
+    "credevi"
+  ],
+  "credere:imperfetto:2": [
+    "credeva"
+  ],
+  "credere:imperfetto:3": [
+    "credevamo"
+  ],
+  "credere:imperfetto:4": [
+    "credevate"
+  ],
+  "credere:imperfetto:5": [
+    "credevano"
+  ],
+  "credere:futuro:0": [
+    "crederò"
+  ],
+  "credere:futuro:1": [
+    "crederai"
+  ],
+  "credere:futuro:2": [
+    "crederà"
+  ],
+  "credere:futuro:3": [
+    "crederemo"
+  ],
+  "credere:futuro:4": [
+    "crederete"
+  ],
+  "credere:futuro:5": [
+    "crederanno"
+  ],
+  "credere:condizionale:0": [
+    "crederei"
+  ],
+  "credere:condizionale:1": [
+    "crederesti"
+  ],
+  "credere:condizionale:2": [
+    "crederebbe"
+  ],
+  "credere:condizionale:3": [
+    "crederemmo"
+  ],
+  "credere:condizionale:4": [
+    "credereste"
+  ],
+  "credere:condizionale:5": [
+    "crederebbero"
+  ],
+  "credere:imperativo:1": [
+    "credi"
+  ],
+  "credere:imperativo:2": [
+    "creda"
+  ],
+  "credere:imperativo:3": [
+    "crediamo"
+  ],
+  "credere:imperativo:4": [
+    "credete"
+  ],
+  "credere:imperativo:5": [
+    "credano"
+  ],
+  "credere:congiuntivo:0": [
+    "creda"
+  ],
+  "credere:congiuntivo:1": [
+    "creda"
+  ],
+  "credere:congiuntivo:2": [
+    "creda"
+  ],
+  "credere:congiuntivo:3": [
+    "crediamo"
+  ],
+  "credere:congiuntivo:4": [
+    "crediate"
+  ],
+  "credere:congiuntivo:5": [
+    "credano"
+  ],
+  "partire:presente:0": [
+    "parto"
+  ],
+  "partire:presente:1": [
+    "parti"
+  ],
+  "partire:presente:2": [
+    "parte"
+  ],
+  "partire:presente:3": [
+    "partiamo"
+  ],
+  "partire:presente:4": [
+    "partite"
+  ],
+  "partire:presente:5": [
+    "partono"
+  ],
+  "partire:passato:0": [
+    "sono partito",
+    "sono partita"
+  ],
+  "partire:passato:1": [
+    "sei partito",
+    "sei partita"
+  ],
+  "partire:passato:2": [
+    "è partito",
+    "è partita"
+  ],
+  "partire:passato:3": [
+    "siamo partiti",
+    "siamo partite"
+  ],
+  "partire:passato:4": [
+    "siete partiti",
+    "siete partite"
+  ],
+  "partire:passato:5": [
+    "sono partiti",
+    "sono partite"
+  ],
+  "partire:imperfetto:0": [
+    "partivo"
+  ],
+  "partire:imperfetto:1": [
+    "partivi"
+  ],
+  "partire:imperfetto:2": [
+    "partiva"
+  ],
+  "partire:imperfetto:3": [
+    "partivamo"
+  ],
+  "partire:imperfetto:4": [
+    "partivate"
+  ],
+  "partire:imperfetto:5": [
+    "partivano"
+  ],
+  "partire:futuro:0": [
+    "partirò"
+  ],
+  "partire:futuro:1": [
+    "partirai"
+  ],
+  "partire:futuro:2": [
+    "partirà"
+  ],
+  "partire:futuro:3": [
+    "partiremo"
+  ],
+  "partire:futuro:4": [
+    "partirete"
+  ],
+  "partire:futuro:5": [
+    "partiranno"
+  ],
+  "partire:condizionale:0": [
+    "partirei"
+  ],
+  "partire:condizionale:1": [
+    "partiresti"
+  ],
+  "partire:condizionale:2": [
+    "partirebbe"
+  ],
+  "partire:condizionale:3": [
+    "partiremmo"
+  ],
+  "partire:condizionale:4": [
+    "partireste"
+  ],
+  "partire:condizionale:5": [
+    "partirebbero"
+  ],
+  "partire:imperativo:1": [
+    "parti"
+  ],
+  "partire:imperativo:2": [
+    "parta"
+  ],
+  "partire:imperativo:3": [
+    "partiamo"
+  ],
+  "partire:imperativo:4": [
+    "partite"
+  ],
+  "partire:imperativo:5": [
+    "partano"
+  ],
+  "partire:congiuntivo:0": [
+    "parta"
+  ],
+  "partire:congiuntivo:1": [
+    "parta"
+  ],
+  "partire:congiuntivo:2": [
+    "parta"
+  ],
+  "partire:congiuntivo:3": [
+    "partiamo"
+  ],
+  "partire:congiuntivo:4": [
+    "partiate"
+  ],
+  "partire:congiuntivo:5": [
+    "partano"
+  ],
+  "finire:presente:0": [
+    "finisco"
+  ],
+  "finire:presente:1": [
+    "finisci"
+  ],
+  "finire:presente:2": [
+    "finisce"
+  ],
+  "finire:presente:3": [
+    "finiamo"
+  ],
+  "finire:presente:4": [
+    "finite"
+  ],
+  "finire:presente:5": [
+    "finiscono"
+  ],
+  "finire:passato:0": [
+    "ho finito"
+  ],
+  "finire:passato:1": [
+    "hai finito"
+  ],
+  "finire:passato:2": [
+    "ha finito"
+  ],
+  "finire:passato:3": [
+    "abbiamo finito"
+  ],
+  "finire:passato:4": [
+    "avete finito"
+  ],
+  "finire:passato:5": [
+    "hanno finito"
+  ],
+  "finire:imperfetto:0": [
+    "finivo"
+  ],
+  "finire:imperfetto:1": [
+    "finivi"
+  ],
+  "finire:imperfetto:2": [
+    "finiva"
+  ],
+  "finire:imperfetto:3": [
+    "finivamo"
+  ],
+  "finire:imperfetto:4": [
+    "finivate"
+  ],
+  "finire:imperfetto:5": [
+    "finivano"
+  ],
+  "finire:futuro:0": [
+    "finirò"
+  ],
+  "finire:futuro:1": [
+    "finirai"
+  ],
+  "finire:futuro:2": [
+    "finirà"
+  ],
+  "finire:futuro:3": [
+    "finiremo"
+  ],
+  "finire:futuro:4": [
+    "finirete"
+  ],
+  "finire:futuro:5": [
+    "finiranno"
+  ],
+  "finire:condizionale:0": [
+    "finirei"
+  ],
+  "finire:condizionale:1": [
+    "finiresti"
+  ],
+  "finire:condizionale:2": [
+    "finirebbe"
+  ],
+  "finire:condizionale:3": [
+    "finiremmo"
+  ],
+  "finire:condizionale:4": [
+    "finireste"
+  ],
+  "finire:condizionale:5": [
+    "finirebbero"
+  ],
+  "finire:imperativo:1": [
+    "finisci"
+  ],
+  "finire:imperativo:2": [
+    "finisca"
+  ],
+  "finire:imperativo:3": [
+    "finiamo"
+  ],
+  "finire:imperativo:4": [
+    "finite"
+  ],
+  "finire:imperativo:5": [
+    "finiscano"
+  ],
+  "finire:congiuntivo:0": [
+    "finisca"
+  ],
+  "finire:congiuntivo:1": [
+    "finisca"
+  ],
+  "finire:congiuntivo:2": [
+    "finisca"
+  ],
+  "finire:congiuntivo:3": [
+    "finiamo"
+  ],
+  "finire:congiuntivo:4": [
+    "finiate"
+  ],
+  "finire:congiuntivo:5": [
+    "finiscano"
+  ],
+  "andare:presente:0": [
+    "vado"
+  ],
+  "andare:presente:1": [
+    "vai"
+  ],
+  "andare:presente:2": [
+    "va"
+  ],
+  "andare:presente:3": [
+    "andiamo"
+  ],
+  "andare:presente:4": [
+    "andate"
+  ],
+  "andare:presente:5": [
+    "vanno"
+  ],
+  "andare:passato:0": [
+    "sono andato",
+    "sono andata"
+  ],
+  "andare:passato:1": [
+    "sei andato",
+    "sei andata"
+  ],
+  "andare:passato:2": [
+    "è andato",
+    "è andata"
+  ],
+  "andare:passato:3": [
+    "siamo andati",
+    "siamo andate"
+  ],
+  "andare:passato:4": [
+    "siete andati",
+    "siete andate"
+  ],
+  "andare:passato:5": [
+    "sono andati",
+    "sono andate"
+  ],
+  "andare:imperfetto:0": [
+    "andavo"
+  ],
+  "andare:imperfetto:1": [
+    "andavi"
+  ],
+  "andare:imperfetto:2": [
+    "andava"
+  ],
+  "andare:imperfetto:3": [
+    "andavamo"
+  ],
+  "andare:imperfetto:4": [
+    "andavate"
+  ],
+  "andare:imperfetto:5": [
+    "andavano"
+  ],
+  "andare:futuro:0": [
+    "andrò"
+  ],
+  "andare:futuro:1": [
+    "andrai"
+  ],
+  "andare:futuro:2": [
+    "andrà"
+  ],
+  "andare:futuro:3": [
+    "andremo"
+  ],
+  "andare:futuro:4": [
+    "andrete"
+  ],
+  "andare:futuro:5": [
+    "andranno"
+  ],
+  "andare:condizionale:0": [
+    "andrei"
+  ],
+  "andare:condizionale:1": [
+    "andresti"
+  ],
+  "andare:condizionale:2": [
+    "andrebbe"
+  ],
+  "andare:condizionale:3": [
+    "andremmo"
+  ],
+  "andare:condizionale:4": [
+    "andreste"
+  ],
+  "andare:condizionale:5": [
+    "andrebbero"
+  ],
+  "andare:imperativo:1": [
+    "va’",
+    "vai"
+  ],
+  "andare:imperativo:2": [
+    "vada"
+  ],
+  "andare:imperativo:3": [
+    "andiamo"
+  ],
+  "andare:imperativo:4": [
+    "andate"
+  ],
+  "andare:imperativo:5": [
+    "vadano"
+  ],
+  "andare:congiuntivo:0": [
+    "vada"
+  ],
+  "andare:congiuntivo:1": [
+    "vada"
+  ],
+  "andare:congiuntivo:2": [
+    "vada"
+  ],
+  "andare:congiuntivo:3": [
+    "andiamo"
+  ],
+  "andare:congiuntivo:4": [
+    "andiate"
+  ],
+  "andare:congiuntivo:5": [
+    "vadano"
+  ],
+  "fare:presente:0": [
+    "faccio"
+  ],
+  "fare:presente:1": [
+    "fai"
+  ],
+  "fare:presente:2": [
+    "fa"
+  ],
+  "fare:presente:3": [
+    "facciamo"
+  ],
+  "fare:presente:4": [
+    "fate"
+  ],
+  "fare:presente:5": [
+    "fanno"
+  ],
+  "fare:passato:0": [
+    "ho fatto"
+  ],
+  "fare:passato:1": [
+    "hai fatto"
+  ],
+  "fare:passato:2": [
+    "ha fatto"
+  ],
+  "fare:passato:3": [
+    "abbiamo fatto"
+  ],
+  "fare:passato:4": [
+    "avete fatto"
+  ],
+  "fare:passato:5": [
+    "hanno fatto"
+  ],
+  "fare:imperfetto:0": [
+    "facevo"
+  ],
+  "fare:imperfetto:1": [
+    "facevi"
+  ],
+  "fare:imperfetto:2": [
+    "faceva"
+  ],
+  "fare:imperfetto:3": [
+    "facevamo"
+  ],
+  "fare:imperfetto:4": [
+    "facevate"
+  ],
+  "fare:imperfetto:5": [
+    "facevano"
+  ],
+  "fare:futuro:0": [
+    "farò"
+  ],
+  "fare:futuro:1": [
+    "farai"
+  ],
+  "fare:futuro:2": [
+    "farà"
+  ],
+  "fare:futuro:3": [
+    "faremo"
+  ],
+  "fare:futuro:4": [
+    "farete"
+  ],
+  "fare:futuro:5": [
+    "faranno"
+  ],
+  "fare:condizionale:0": [
+    "farei"
+  ],
+  "fare:condizionale:1": [
+    "faresti"
+  ],
+  "fare:condizionale:2": [
+    "farebbe"
+  ],
+  "fare:condizionale:3": [
+    "faremmo"
+  ],
+  "fare:condizionale:4": [
+    "fareste"
+  ],
+  "fare:condizionale:5": [
+    "farebbero"
+  ],
+  "fare:imperativo:1": [
+    "fa’",
+    "fai"
+  ],
+  "fare:imperativo:2": [
+    "faccia"
+  ],
+  "fare:imperativo:3": [
+    "facciamo"
+  ],
+  "fare:imperativo:4": [
+    "fate"
+  ],
+  "fare:imperativo:5": [
+    "facciano"
+  ],
+  "fare:congiuntivo:0": [
+    "faccia"
+  ],
+  "fare:congiuntivo:1": [
+    "faccia"
+  ],
+  "fare:congiuntivo:2": [
+    "faccia"
+  ],
+  "fare:congiuntivo:3": [
+    "facciamo"
+  ],
+  "fare:congiuntivo:4": [
+    "facciate"
+  ],
+  "fare:congiuntivo:5": [
+    "facciano"
+  ],
+  "stare:presente:0": [
+    "sto"
+  ],
+  "stare:presente:1": [
+    "stai"
+  ],
+  "stare:presente:2": [
+    "sta"
+  ],
+  "stare:presente:3": [
+    "stiamo"
+  ],
+  "stare:presente:4": [
+    "state"
+  ],
+  "stare:presente:5": [
+    "stanno"
+  ],
+  "stare:passato:0": [
+    "sono stato",
+    "sono stata"
+  ],
+  "stare:passato:1": [
+    "sei stato",
+    "sei stata"
+  ],
+  "stare:passato:2": [
+    "è stato",
+    "è stata"
+  ],
+  "stare:passato:3": [
+    "siamo stati",
+    "siamo state"
+  ],
+  "stare:passato:4": [
+    "siete stati",
+    "siete state"
+  ],
+  "stare:passato:5": [
+    "sono stati",
+    "sono state"
+  ],
+  "stare:imperfetto:0": [
+    "stavo"
+  ],
+  "stare:imperfetto:1": [
+    "stavi"
+  ],
+  "stare:imperfetto:2": [
+    "stava"
+  ],
+  "stare:imperfetto:3": [
+    "stavamo"
+  ],
+  "stare:imperfetto:4": [
+    "stavate"
+  ],
+  "stare:imperfetto:5": [
+    "stavano"
+  ],
+  "stare:futuro:0": [
+    "starò"
+  ],
+  "stare:futuro:1": [
+    "starai"
+  ],
+  "stare:futuro:2": [
+    "starà"
+  ],
+  "stare:futuro:3": [
+    "staremo"
+  ],
+  "stare:futuro:4": [
+    "starete"
+  ],
+  "stare:futuro:5": [
+    "staranno"
+  ],
+  "stare:condizionale:0": [
+    "starei"
+  ],
+  "stare:condizionale:1": [
+    "staresti"
+  ],
+  "stare:condizionale:2": [
+    "starebbe"
+  ],
+  "stare:condizionale:3": [
+    "staremmo"
+  ],
+  "stare:condizionale:4": [
+    "stareste"
+  ],
+  "stare:condizionale:5": [
+    "starebbero"
+  ],
+  "stare:imperativo:1": [
+    "sta’",
+    "stai"
+  ],
+  "stare:imperativo:2": [
+    "stia"
+  ],
+  "stare:imperativo:3": [
+    "stiamo"
+  ],
+  "stare:imperativo:4": [
+    "state"
+  ],
+  "stare:imperativo:5": [
+    "stiano"
+  ],
+  "stare:congiuntivo:0": [
+    "stia"
+  ],
+  "stare:congiuntivo:1": [
+    "stia"
+  ],
+  "stare:congiuntivo:2": [
+    "stia"
+  ],
+  "stare:congiuntivo:3": [
+    "stiamo"
+  ],
+  "stare:congiuntivo:4": [
+    "stiate"
+  ],
+  "stare:congiuntivo:5": [
+    "stiano"
+  ],
+  "dare:presente:0": [
+    "do"
+  ],
+  "dare:presente:1": [
+    "dai"
+  ],
+  "dare:presente:2": [
+    "dà"
+  ],
+  "dare:presente:3": [
+    "diamo"
+  ],
+  "dare:presente:4": [
+    "date"
+  ],
+  "dare:presente:5": [
+    "danno"
+  ],
+  "dare:passato:0": [
+    "ho dato"
+  ],
+  "dare:passato:1": [
+    "hai dato"
+  ],
+  "dare:passato:2": [
+    "ha dato"
+  ],
+  "dare:passato:3": [
+    "abbiamo dato"
+  ],
+  "dare:passato:4": [
+    "avete dato"
+  ],
+  "dare:passato:5": [
+    "hanno dato"
+  ],
+  "dare:imperfetto:0": [
+    "davo"
+  ],
+  "dare:imperfetto:1": [
+    "davi"
+  ],
+  "dare:imperfetto:2": [
+    "dava"
+  ],
+  "dare:imperfetto:3": [
+    "davamo"
+  ],
+  "dare:imperfetto:4": [
+    "davate"
+  ],
+  "dare:imperfetto:5": [
+    "davano"
+  ],
+  "dare:futuro:0": [
+    "darò"
+  ],
+  "dare:futuro:1": [
+    "darai"
+  ],
+  "dare:futuro:2": [
+    "darà"
+  ],
+  "dare:futuro:3": [
+    "daremo"
+  ],
+  "dare:futuro:4": [
+    "darete"
+  ],
+  "dare:futuro:5": [
+    "daranno"
+  ],
+  "dare:condizionale:0": [
+    "darei"
+  ],
+  "dare:condizionale:1": [
+    "daresti"
+  ],
+  "dare:condizionale:2": [
+    "darebbe"
+  ],
+  "dare:condizionale:3": [
+    "daremmo"
+  ],
+  "dare:condizionale:4": [
+    "dareste"
+  ],
+  "dare:condizionale:5": [
+    "darebbero"
+  ],
+  "dare:imperativo:1": [
+    "da’",
+    "dai"
+  ],
+  "dare:imperativo:2": [
+    "dia"
+  ],
+  "dare:imperativo:3": [
+    "diamo"
+  ],
+  "dare:imperativo:4": [
+    "date"
+  ],
+  "dare:imperativo:5": [
+    "diano"
+  ],
+  "dare:congiuntivo:0": [
+    "dia"
+  ],
+  "dare:congiuntivo:1": [
+    "dia"
+  ],
+  "dare:congiuntivo:2": [
+    "dia"
+  ],
+  "dare:congiuntivo:3": [
+    "diamo"
+  ],
+  "dare:congiuntivo:4": [
+    "diate"
+  ],
+  "dare:congiuntivo:5": [
+    "diano"
+  ],
+  "dire:presente:0": [
+    "dico"
+  ],
+  "dire:presente:1": [
+    "dici"
+  ],
+  "dire:presente:2": [
+    "dice"
+  ],
+  "dire:presente:3": [
+    "diciamo"
+  ],
+  "dire:presente:4": [
+    "dite"
+  ],
+  "dire:presente:5": [
+    "dicono"
+  ],
+  "dire:passato:0": [
+    "ho detto"
+  ],
+  "dire:passato:1": [
+    "hai detto"
+  ],
+  "dire:passato:2": [
+    "ha detto"
+  ],
+  "dire:passato:3": [
+    "abbiamo detto"
+  ],
+  "dire:passato:4": [
+    "avete detto"
+  ],
+  "dire:passato:5": [
+    "hanno detto"
+  ],
+  "dire:imperfetto:0": [
+    "dicevo"
+  ],
+  "dire:imperfetto:1": [
+    "dicevi"
+  ],
+  "dire:imperfetto:2": [
+    "diceva"
+  ],
+  "dire:imperfetto:3": [
+    "dicevamo"
+  ],
+  "dire:imperfetto:4": [
+    "dicevate"
+  ],
+  "dire:imperfetto:5": [
+    "dicevano"
+  ],
+  "dire:futuro:0": [
+    "dirò"
+  ],
+  "dire:futuro:1": [
+    "dirai"
+  ],
+  "dire:futuro:2": [
+    "dirà"
+  ],
+  "dire:futuro:3": [
+    "diremo"
+  ],
+  "dire:futuro:4": [
+    "direte"
+  ],
+  "dire:futuro:5": [
+    "diranno"
+  ],
+  "dire:condizionale:0": [
+    "direi"
+  ],
+  "dire:condizionale:1": [
+    "diresti"
+  ],
+  "dire:condizionale:2": [
+    "direbbe"
+  ],
+  "dire:condizionale:3": [
+    "diremmo"
+  ],
+  "dire:condizionale:4": [
+    "direste"
+  ],
+  "dire:condizionale:5": [
+    "direbbero"
+  ],
+  "dire:imperativo:1": [
+    "di’"
+  ],
+  "dire:imperativo:2": [
+    "dica"
+  ],
+  "dire:imperativo:3": [
+    "diciamo"
+  ],
+  "dire:imperativo:4": [
+    "dite"
+  ],
+  "dire:imperativo:5": [
+    "dicano"
+  ],
+  "dire:congiuntivo:0": [
+    "dica"
+  ],
+  "dire:congiuntivo:1": [
+    "dica"
+  ],
+  "dire:congiuntivo:2": [
+    "dica"
+  ],
+  "dire:congiuntivo:3": [
+    "diciamo"
+  ],
+  "dire:congiuntivo:4": [
+    "diciate"
+  ],
+  "dire:congiuntivo:5": [
+    "dicano"
+  ],
+  "venire:presente:0": [
+    "vengo"
+  ],
+  "venire:presente:1": [
+    "vieni"
+  ],
+  "venire:presente:2": [
+    "viene"
+  ],
+  "venire:presente:3": [
+    "veniamo"
+  ],
+  "venire:presente:4": [
+    "venite"
+  ],
+  "venire:presente:5": [
+    "vengono"
+  ],
+  "venire:passato:0": [
+    "sono venuto",
+    "sono venuta"
+  ],
+  "venire:passato:1": [
+    "sei venuto",
+    "sei venuta"
+  ],
+  "venire:passato:2": [
+    "è venuto",
+    "è venuta"
+  ],
+  "venire:passato:3": [
+    "siamo venuti",
+    "siamo venute"
+  ],
+  "venire:passato:4": [
+    "siete venuti",
+    "siete venute"
+  ],
+  "venire:passato:5": [
+    "sono venuti",
+    "sono venute"
+  ],
+  "venire:imperfetto:0": [
+    "venivo"
+  ],
+  "venire:imperfetto:1": [
+    "venivi"
+  ],
+  "venire:imperfetto:2": [
+    "veniva"
+  ],
+  "venire:imperfetto:3": [
+    "venivamo"
+  ],
+  "venire:imperfetto:4": [
+    "venivate"
+  ],
+  "venire:imperfetto:5": [
+    "venivano"
+  ],
+  "venire:futuro:0": [
+    "verrò"
+  ],
+  "venire:futuro:1": [
+    "verrai"
+  ],
+  "venire:futuro:2": [
+    "verrà"
+  ],
+  "venire:futuro:3": [
+    "verremo"
+  ],
+  "venire:futuro:4": [
+    "verrete"
+  ],
+  "venire:futuro:5": [
+    "verranno"
+  ],
+  "venire:condizionale:0": [
+    "verrei"
+  ],
+  "venire:condizionale:1": [
+    "verresti"
+  ],
+  "venire:condizionale:2": [
+    "verrebbe"
+  ],
+  "venire:condizionale:3": [
+    "verremmo"
+  ],
+  "venire:condizionale:4": [
+    "verreste"
+  ],
+  "venire:condizionale:5": [
+    "verrebbero"
+  ],
+  "venire:imperativo:1": [
+    "vieni"
+  ],
+  "venire:imperativo:2": [
+    "venga"
+  ],
+  "venire:imperativo:3": [
+    "veniamo"
+  ],
+  "venire:imperativo:4": [
+    "venite"
+  ],
+  "venire:imperativo:5": [
+    "vengano"
+  ],
+  "venire:congiuntivo:0": [
+    "venga"
+  ],
+  "venire:congiuntivo:1": [
+    "venga"
+  ],
+  "venire:congiuntivo:2": [
+    "venga"
+  ],
+  "venire:congiuntivo:3": [
+    "veniamo"
+  ],
+  "venire:congiuntivo:4": [
+    "veniate"
+  ],
+  "venire:congiuntivo:5": [
+    "vengano"
+  ],
+  "potere:presente:0": [
+    "posso"
+  ],
+  "potere:presente:1": [
+    "puoi"
+  ],
+  "potere:presente:2": [
+    "può"
+  ],
+  "potere:presente:3": [
+    "possiamo"
+  ],
+  "potere:presente:4": [
+    "potete"
+  ],
+  "potere:presente:5": [
+    "possono"
+  ],
+  "potere:passato:0": [
+    "ho potuto"
+  ],
+  "potere:passato:1": [
+    "hai potuto"
+  ],
+  "potere:passato:2": [
+    "ha potuto"
+  ],
+  "potere:passato:3": [
+    "abbiamo potuto"
+  ],
+  "potere:passato:4": [
+    "avete potuto"
+  ],
+  "potere:passato:5": [
+    "hanno potuto"
+  ],
+  "potere:imperfetto:0": [
+    "potevo"
+  ],
+  "potere:imperfetto:1": [
+    "potevi"
+  ],
+  "potere:imperfetto:2": [
+    "poteva"
+  ],
+  "potere:imperfetto:3": [
+    "potevamo"
+  ],
+  "potere:imperfetto:4": [
+    "potevate"
+  ],
+  "potere:imperfetto:5": [
+    "potevano"
+  ],
+  "potere:futuro:0": [
+    "potrò"
+  ],
+  "potere:futuro:1": [
+    "potrai"
+  ],
+  "potere:futuro:2": [
+    "potrà"
+  ],
+  "potere:futuro:3": [
+    "potremo"
+  ],
+  "potere:futuro:4": [
+    "potrete"
+  ],
+  "potere:futuro:5": [
+    "potranno"
+  ],
+  "potere:condizionale:0": [
+    "potrei"
+  ],
+  "potere:condizionale:1": [
+    "potresti"
+  ],
+  "potere:condizionale:2": [
+    "potrebbe"
+  ],
+  "potere:condizionale:3": [
+    "potremmo"
+  ],
+  "potere:condizionale:4": [
+    "potreste"
+  ],
+  "potere:condizionale:5": [
+    "potrebbero"
+  ],
+  "potere:congiuntivo:0": [
+    "possa"
+  ],
+  "potere:congiuntivo:1": [
+    "possa"
+  ],
+  "potere:congiuntivo:2": [
+    "possa"
+  ],
+  "potere:congiuntivo:3": [
+    "possiamo"
+  ],
+  "potere:congiuntivo:4": [
+    "possiate"
+  ],
+  "potere:congiuntivo:5": [
+    "possano"
+  ],
+  "volere:presente:0": [
+    "voglio"
+  ],
+  "volere:presente:1": [
+    "vuoi"
+  ],
+  "volere:presente:2": [
+    "vuole"
+  ],
+  "volere:presente:3": [
+    "vogliamo"
+  ],
+  "volere:presente:4": [
+    "volete"
+  ],
+  "volere:presente:5": [
+    "vogliono"
+  ],
+  "volere:passato:0": [
+    "ho voluto"
+  ],
+  "volere:passato:1": [
+    "hai voluto"
+  ],
+  "volere:passato:2": [
+    "ha voluto"
+  ],
+  "volere:passato:3": [
+    "abbiamo voluto"
+  ],
+  "volere:passato:4": [
+    "avete voluto"
+  ],
+  "volere:passato:5": [
+    "hanno voluto"
+  ],
+  "volere:imperfetto:0": [
+    "volevo"
+  ],
+  "volere:imperfetto:1": [
+    "volevi"
+  ],
+  "volere:imperfetto:2": [
+    "voleva"
+  ],
+  "volere:imperfetto:3": [
+    "volevamo"
+  ],
+  "volere:imperfetto:4": [
+    "volevate"
+  ],
+  "volere:imperfetto:5": [
+    "volevano"
+  ],
+  "volere:futuro:0": [
+    "vorrò"
+  ],
+  "volere:futuro:1": [
+    "vorrai"
+  ],
+  "volere:futuro:2": [
+    "vorrà"
+  ],
+  "volere:futuro:3": [
+    "vorremo"
+  ],
+  "volere:futuro:4": [
+    "vorrete"
+  ],
+  "volere:futuro:5": [
+    "vorranno"
+  ],
+  "volere:condizionale:0": [
+    "vorrei"
+  ],
+  "volere:condizionale:1": [
+    "vorresti"
+  ],
+  "volere:condizionale:2": [
+    "vorrebbe"
+  ],
+  "volere:condizionale:3": [
+    "vorremmo"
+  ],
+  "volere:condizionale:4": [
+    "vorreste"
+  ],
+  "volere:condizionale:5": [
+    "vorrebbero"
+  ],
+  "volere:imperativo:1": [
+    "vogli"
+  ],
+  "volere:imperativo:2": [
+    "voglia"
+  ],
+  "volere:imperativo:3": [
+    "vogliamo"
+  ],
+  "volere:imperativo:4": [
+    "vogliate"
+  ],
+  "volere:imperativo:5": [
+    "vogliano"
+  ],
+  "volere:congiuntivo:0": [
+    "voglia"
+  ],
+  "volere:congiuntivo:1": [
+    "voglia"
+  ],
+  "volere:congiuntivo:2": [
+    "voglia"
+  ],
+  "volere:congiuntivo:3": [
+    "vogliamo"
+  ],
+  "volere:congiuntivo:4": [
+    "vogliate"
+  ],
+  "volere:congiuntivo:5": [
+    "vogliano"
+  ],
+  "dovere:presente:0": [
+    "devo"
+  ],
+  "dovere:presente:1": [
+    "devi"
+  ],
+  "dovere:presente:2": [
+    "deve"
+  ],
+  "dovere:presente:3": [
+    "dobbiamo"
+  ],
+  "dovere:presente:4": [
+    "dovete"
+  ],
+  "dovere:presente:5": [
+    "devono"
+  ],
+  "dovere:passato:0": [
+    "ho dovuto"
+  ],
+  "dovere:passato:1": [
+    "hai dovuto"
+  ],
+  "dovere:passato:2": [
+    "ha dovuto"
+  ],
+  "dovere:passato:3": [
+    "abbiamo dovuto"
+  ],
+  "dovere:passato:4": [
+    "avete dovuto"
+  ],
+  "dovere:passato:5": [
+    "hanno dovuto"
+  ],
+  "dovere:imperfetto:0": [
+    "dovevo"
+  ],
+  "dovere:imperfetto:1": [
+    "dovevi"
+  ],
+  "dovere:imperfetto:2": [
+    "doveva"
+  ],
+  "dovere:imperfetto:3": [
+    "dovevamo"
+  ],
+  "dovere:imperfetto:4": [
+    "dovevate"
+  ],
+  "dovere:imperfetto:5": [
+    "dovevano"
+  ],
+  "dovere:futuro:0": [
+    "dovrò"
+  ],
+  "dovere:futuro:1": [
+    "dovrai"
+  ],
+  "dovere:futuro:2": [
+    "dovrà"
+  ],
+  "dovere:futuro:3": [
+    "dovremo"
+  ],
+  "dovere:futuro:4": [
+    "dovrete"
+  ],
+  "dovere:futuro:5": [
+    "dovranno"
+  ],
+  "dovere:condizionale:0": [
+    "dovrei"
+  ],
+  "dovere:condizionale:1": [
+    "dovresti"
+  ],
+  "dovere:condizionale:2": [
+    "dovrebbe"
+  ],
+  "dovere:condizionale:3": [
+    "dovremmo"
+  ],
+  "dovere:condizionale:4": [
+    "dovreste"
+  ],
+  "dovere:condizionale:5": [
+    "dovrebbero"
+  ],
+  "dovere:congiuntivo:0": [
+    "debba"
+  ],
+  "dovere:congiuntivo:1": [
+    "debba"
+  ],
+  "dovere:congiuntivo:2": [
+    "debba"
+  ],
+  "dovere:congiuntivo:3": [
+    "dobbiamo"
+  ],
+  "dovere:congiuntivo:4": [
+    "dobbiate"
+  ],
+  "dovere:congiuntivo:5": [
+    "debbano"
+  ],
+  "sapere:presente:0": [
+    "so"
+  ],
+  "sapere:presente:1": [
+    "sai"
+  ],
+  "sapere:presente:2": [
+    "sa"
+  ],
+  "sapere:presente:3": [
+    "sappiamo"
+  ],
+  "sapere:presente:4": [
+    "sapete"
+  ],
+  "sapere:presente:5": [
+    "sanno"
+  ],
+  "sapere:passato:0": [
+    "ho saputo"
+  ],
+  "sapere:passato:1": [
+    "hai saputo"
+  ],
+  "sapere:passato:2": [
+    "ha saputo"
+  ],
+  "sapere:passato:3": [
+    "abbiamo saputo"
+  ],
+  "sapere:passato:4": [
+    "avete saputo"
+  ],
+  "sapere:passato:5": [
+    "hanno saputo"
+  ],
+  "sapere:imperfetto:0": [
+    "sapevo"
+  ],
+  "sapere:imperfetto:1": [
+    "sapevi"
+  ],
+  "sapere:imperfetto:2": [
+    "sapeva"
+  ],
+  "sapere:imperfetto:3": [
+    "sapevamo"
+  ],
+  "sapere:imperfetto:4": [
+    "sapevate"
+  ],
+  "sapere:imperfetto:5": [
+    "sapevano"
+  ],
+  "sapere:futuro:0": [
+    "saprò"
+  ],
+  "sapere:futuro:1": [
+    "saprai"
+  ],
+  "sapere:futuro:2": [
+    "saprà"
+  ],
+  "sapere:futuro:3": [
+    "sapremo"
+  ],
+  "sapere:futuro:4": [
+    "saprete"
+  ],
+  "sapere:futuro:5": [
+    "sapranno"
+  ],
+  "sapere:condizionale:0": [
+    "saprei"
+  ],
+  "sapere:condizionale:1": [
+    "sapresti"
+  ],
+  "sapere:condizionale:2": [
+    "saprebbe"
+  ],
+  "sapere:condizionale:3": [
+    "sapremmo"
+  ],
+  "sapere:condizionale:4": [
+    "sapreste"
+  ],
+  "sapere:condizionale:5": [
+    "saprebbero"
+  ],
+  "sapere:imperativo:1": [
+    "sappi"
+  ],
+  "sapere:imperativo:2": [
+    "sappia"
+  ],
+  "sapere:imperativo:3": [
+    "sappiamo"
+  ],
+  "sapere:imperativo:4": [
+    "sappiate"
+  ],
+  "sapere:imperativo:5": [
+    "sappiano"
+  ],
+  "sapere:congiuntivo:0": [
+    "sappia"
+  ],
+  "sapere:congiuntivo:1": [
+    "sappia"
+  ],
+  "sapere:congiuntivo:2": [
+    "sappia"
+  ],
+  "sapere:congiuntivo:3": [
+    "sappiamo"
+  ],
+  "sapere:congiuntivo:4": [
+    "sappiate"
+  ],
+  "sapere:congiuntivo:5": [
+    "sappiano"
+  ],
+  "vedere:presente:0": [
+    "vedo"
+  ],
+  "vedere:presente:1": [
+    "vedi"
+  ],
+  "vedere:presente:2": [
+    "vede"
+  ],
+  "vedere:presente:3": [
+    "vediamo"
+  ],
+  "vedere:presente:4": [
+    "vedete"
+  ],
+  "vedere:presente:5": [
+    "vedono"
+  ],
+  "vedere:passato:0": [
+    "ho visto",
+    "ho veduto"
+  ],
+  "vedere:passato:1": [
+    "hai visto",
+    "hai veduto"
+  ],
+  "vedere:passato:2": [
+    "ha visto",
+    "ha veduto"
+  ],
+  "vedere:passato:3": [
+    "abbiamo visto",
+    "abbiamo veduto"
+  ],
+  "vedere:passato:4": [
+    "avete visto",
+    "avete veduto"
+  ],
+  "vedere:passato:5": [
+    "hanno visto",
+    "hanno veduto"
+  ],
+  "vedere:imperfetto:0": [
+    "vedevo"
+  ],
+  "vedere:imperfetto:1": [
+    "vedevi"
+  ],
+  "vedere:imperfetto:2": [
+    "vedeva"
+  ],
+  "vedere:imperfetto:3": [
+    "vedevamo"
+  ],
+  "vedere:imperfetto:4": [
+    "vedevate"
+  ],
+  "vedere:imperfetto:5": [
+    "vedevano"
+  ],
+  "vedere:futuro:0": [
+    "vedrò"
+  ],
+  "vedere:futuro:1": [
+    "vedrai"
+  ],
+  "vedere:futuro:2": [
+    "vedrà"
+  ],
+  "vedere:futuro:3": [
+    "vedremo"
+  ],
+  "vedere:futuro:4": [
+    "vedrete"
+  ],
+  "vedere:futuro:5": [
+    "vedranno"
+  ],
+  "vedere:condizionale:0": [
+    "vedrei"
+  ],
+  "vedere:condizionale:1": [
+    "vedresti"
+  ],
+  "vedere:condizionale:2": [
+    "vedrebbe"
+  ],
+  "vedere:condizionale:3": [
+    "vedremmo"
+  ],
+  "vedere:condizionale:4": [
+    "vedreste"
+  ],
+  "vedere:condizionale:5": [
+    "vedrebbero"
+  ],
+  "vedere:imperativo:1": [
+    "vedi"
+  ],
+  "vedere:imperativo:2": [
+    "veda"
+  ],
+  "vedere:imperativo:3": [
+    "vediamo"
+  ],
+  "vedere:imperativo:4": [
+    "vedete"
+  ],
+  "vedere:imperativo:5": [
+    "vedano"
+  ],
+  "vedere:congiuntivo:0": [
+    "veda"
+  ],
+  "vedere:congiuntivo:1": [
+    "veda"
+  ],
+  "vedere:congiuntivo:2": [
+    "veda"
+  ],
+  "vedere:congiuntivo:3": [
+    "vediamo"
+  ],
+  "vedere:congiuntivo:4": [
+    "vediate"
+  ],
+  "vedere:congiuntivo:5": [
+    "vedano"
+  ],
+  "prendere:presente:0": [
+    "prendo"
+  ],
+  "prendere:presente:1": [
+    "prendi"
+  ],
+  "prendere:presente:2": [
+    "prende"
+  ],
+  "prendere:presente:3": [
+    "prendiamo"
+  ],
+  "prendere:presente:4": [
+    "prendete"
+  ],
+  "prendere:presente:5": [
+    "prendono"
+  ],
+  "prendere:passato:0": [
+    "ho preso"
+  ],
+  "prendere:passato:1": [
+    "hai preso"
+  ],
+  "prendere:passato:2": [
+    "ha preso"
+  ],
+  "prendere:passato:3": [
+    "abbiamo preso"
+  ],
+  "prendere:passato:4": [
+    "avete preso"
+  ],
+  "prendere:passato:5": [
+    "hanno preso"
+  ],
+  "prendere:imperfetto:0": [
+    "prendevo"
+  ],
+  "prendere:imperfetto:1": [
+    "prendevi"
+  ],
+  "prendere:imperfetto:2": [
+    "prendeva"
+  ],
+  "prendere:imperfetto:3": [
+    "prendevamo"
+  ],
+  "prendere:imperfetto:4": [
+    "prendevate"
+  ],
+  "prendere:imperfetto:5": [
+    "prendevano"
+  ],
+  "prendere:futuro:0": [
+    "prenderò"
+  ],
+  "prendere:futuro:1": [
+    "prenderai"
+  ],
+  "prendere:futuro:2": [
+    "prenderà"
+  ],
+  "prendere:futuro:3": [
+    "prenderemo"
+  ],
+  "prendere:futuro:4": [
+    "prenderete"
+  ],
+  "prendere:futuro:5": [
+    "prenderanno"
+  ],
+  "prendere:condizionale:0": [
+    "prenderei"
+  ],
+  "prendere:condizionale:1": [
+    "prenderesti"
+  ],
+  "prendere:condizionale:2": [
+    "prenderebbe"
+  ],
+  "prendere:condizionale:3": [
+    "prenderemmo"
+  ],
+  "prendere:condizionale:4": [
+    "prendereste"
+  ],
+  "prendere:condizionale:5": [
+    "prenderebbero"
+  ],
+  "prendere:imperativo:1": [
+    "prendi"
+  ],
+  "prendere:imperativo:2": [
+    "prenda"
+  ],
+  "prendere:imperativo:3": [
+    "prendiamo"
+  ],
+  "prendere:imperativo:4": [
+    "prendete"
+  ],
+  "prendere:imperativo:5": [
+    "prendano"
+  ],
+  "prendere:congiuntivo:0": [
+    "prenda"
+  ],
+  "prendere:congiuntivo:1": [
+    "prenda"
+  ],
+  "prendere:congiuntivo:2": [
+    "prenda"
+  ],
+  "prendere:congiuntivo:3": [
+    "prendiamo"
+  ],
+  "prendere:congiuntivo:4": [
+    "prendiate"
+  ],
+  "prendere:congiuntivo:5": [
+    "prendano"
+  ],
+  "leggere:presente:0": [
+    "leggo"
+  ],
+  "leggere:presente:1": [
+    "leggi"
+  ],
+  "leggere:presente:2": [
+    "legge"
+  ],
+  "leggere:presente:3": [
+    "leggiamo"
+  ],
+  "leggere:presente:4": [
+    "leggete"
+  ],
+  "leggere:presente:5": [
+    "leggono"
+  ],
+  "leggere:passato:0": [
+    "ho letto"
+  ],
+  "leggere:passato:1": [
+    "hai letto"
+  ],
+  "leggere:passato:2": [
+    "ha letto"
+  ],
+  "leggere:passato:3": [
+    "abbiamo letto"
+  ],
+  "leggere:passato:4": [
+    "avete letto"
+  ],
+  "leggere:passato:5": [
+    "hanno letto"
+  ],
+  "leggere:imperfetto:0": [
+    "leggevo"
+  ],
+  "leggere:imperfetto:1": [
+    "leggevi"
+  ],
+  "leggere:imperfetto:2": [
+    "leggeva"
+  ],
+  "leggere:imperfetto:3": [
+    "leggevamo"
+  ],
+  "leggere:imperfetto:4": [
+    "leggevate"
+  ],
+  "leggere:imperfetto:5": [
+    "leggevano"
+  ],
+  "leggere:futuro:0": [
+    "leggerò"
+  ],
+  "leggere:futuro:1": [
+    "leggerai"
+  ],
+  "leggere:futuro:2": [
+    "leggerà"
+  ],
+  "leggere:futuro:3": [
+    "leggeremo"
+  ],
+  "leggere:futuro:4": [
+    "leggerete"
+  ],
+  "leggere:futuro:5": [
+    "leggeranno"
+  ],
+  "leggere:condizionale:0": [
+    "leggerei"
+  ],
+  "leggere:condizionale:1": [
+    "leggeresti"
+  ],
+  "leggere:condizionale:2": [
+    "leggerebbe"
+  ],
+  "leggere:condizionale:3": [
+    "leggeremmo"
+  ],
+  "leggere:condizionale:4": [
+    "leggereste"
+  ],
+  "leggere:condizionale:5": [
+    "leggerebbero"
+  ],
+  "leggere:imperativo:1": [
+    "leggi"
+  ],
+  "leggere:imperativo:2": [
+    "legga"
+  ],
+  "leggere:imperativo:3": [
+    "leggiamo"
+  ],
+  "leggere:imperativo:4": [
+    "leggete"
+  ],
+  "leggere:imperativo:5": [
+    "leggano"
+  ],
+  "leggere:congiuntivo:0": [
+    "legga"
+  ],
+  "leggere:congiuntivo:1": [
+    "legga"
+  ],
+  "leggere:congiuntivo:2": [
+    "legga"
+  ],
+  "leggere:congiuntivo:3": [
+    "leggiamo"
+  ],
+  "leggere:congiuntivo:4": [
+    "leggiate"
+  ],
+  "leggere:congiuntivo:5": [
+    "leggano"
+  ],
+  "scrivere:presente:0": [
+    "scrivo"
+  ],
+  "scrivere:presente:1": [
+    "scrivi"
+  ],
+  "scrivere:presente:2": [
+    "scrive"
+  ],
+  "scrivere:presente:3": [
+    "scriviamo"
+  ],
+  "scrivere:presente:4": [
+    "scrivete"
+  ],
+  "scrivere:presente:5": [
+    "scrivono"
+  ],
+  "scrivere:passato:0": [
+    "ho scritto"
+  ],
+  "scrivere:passato:1": [
+    "hai scritto"
+  ],
+  "scrivere:passato:2": [
+    "ha scritto"
+  ],
+  "scrivere:passato:3": [
+    "abbiamo scritto"
+  ],
+  "scrivere:passato:4": [
+    "avete scritto"
+  ],
+  "scrivere:passato:5": [
+    "hanno scritto"
+  ],
+  "scrivere:imperfetto:0": [
+    "scrivevo"
+  ],
+  "scrivere:imperfetto:1": [
+    "scrivevi"
+  ],
+  "scrivere:imperfetto:2": [
+    "scriveva"
+  ],
+  "scrivere:imperfetto:3": [
+    "scrivevamo"
+  ],
+  "scrivere:imperfetto:4": [
+    "scrivevate"
+  ],
+  "scrivere:imperfetto:5": [
+    "scrivevano"
+  ],
+  "scrivere:futuro:0": [
+    "scriverò"
+  ],
+  "scrivere:futuro:1": [
+    "scriverai"
+  ],
+  "scrivere:futuro:2": [
+    "scriverà"
+  ],
+  "scrivere:futuro:3": [
+    "scriveremo"
+  ],
+  "scrivere:futuro:4": [
+    "scriverete"
+  ],
+  "scrivere:futuro:5": [
+    "scriveranno"
+  ],
+  "scrivere:condizionale:0": [
+    "scriverei"
+  ],
+  "scrivere:condizionale:1": [
+    "scriveresti"
+  ],
+  "scrivere:condizionale:2": [
+    "scriverebbe"
+  ],
+  "scrivere:condizionale:3": [
+    "scriveremmo"
+  ],
+  "scrivere:condizionale:4": [
+    "scrivereste"
+  ],
+  "scrivere:condizionale:5": [
+    "scriverebbero"
+  ],
+  "scrivere:imperativo:1": [
+    "scrivi"
+  ],
+  "scrivere:imperativo:2": [
+    "scriva"
+  ],
+  "scrivere:imperativo:3": [
+    "scriviamo"
+  ],
+  "scrivere:imperativo:4": [
+    "scrivete"
+  ],
+  "scrivere:imperativo:5": [
+    "scrivano"
+  ],
+  "scrivere:congiuntivo:0": [
+    "scriva"
+  ],
+  "scrivere:congiuntivo:1": [
+    "scriva"
+  ],
+  "scrivere:congiuntivo:2": [
+    "scriva"
+  ],
+  "scrivere:congiuntivo:3": [
+    "scriviamo"
+  ],
+  "scrivere:congiuntivo:4": [
+    "scriviate"
+  ],
+  "scrivere:congiuntivo:5": [
+    "scrivano"
+  ],
+  "mangiare:presente:0": [
+    "mangio"
+  ],
+  "mangiare:presente:1": [
+    "mangi"
+  ],
+  "mangiare:presente:2": [
+    "mangia"
+  ],
+  "mangiare:presente:3": [
+    "mangiamo"
+  ],
+  "mangiare:presente:4": [
+    "mangiate"
+  ],
+  "mangiare:presente:5": [
+    "mangiano"
+  ],
+  "mangiare:passato:0": [
+    "ho mangiato"
+  ],
+  "mangiare:passato:1": [
+    "hai mangiato"
+  ],
+  "mangiare:passato:2": [
+    "ha mangiato"
+  ],
+  "mangiare:passato:3": [
+    "abbiamo mangiato"
+  ],
+  "mangiare:passato:4": [
+    "avete mangiato"
+  ],
+  "mangiare:passato:5": [
+    "hanno mangiato"
+  ],
+  "mangiare:imperfetto:0": [
+    "mangiavo"
+  ],
+  "mangiare:imperfetto:1": [
+    "mangiavi"
+  ],
+  "mangiare:imperfetto:2": [
+    "mangiava"
+  ],
+  "mangiare:imperfetto:3": [
+    "mangiavamo"
+  ],
+  "mangiare:imperfetto:4": [
+    "mangiavate"
+  ],
+  "mangiare:imperfetto:5": [
+    "mangiavano"
+  ],
+  "mangiare:futuro:0": [
+    "mangerò"
+  ],
+  "mangiare:futuro:1": [
+    "mangerai"
+  ],
+  "mangiare:futuro:2": [
+    "mangerà"
+  ],
+  "mangiare:futuro:3": [
+    "mangeremo"
+  ],
+  "mangiare:futuro:4": [
+    "mangerete"
+  ],
+  "mangiare:futuro:5": [
+    "mangeranno"
+  ],
+  "mangiare:condizionale:0": [
+    "mangerei"
+  ],
+  "mangiare:condizionale:1": [
+    "mangeresti"
+  ],
+  "mangiare:condizionale:2": [
+    "mangerebbe"
+  ],
+  "mangiare:condizionale:3": [
+    "mangeremmo"
+  ],
+  "mangiare:condizionale:4": [
+    "mangereste"
+  ],
+  "mangiare:condizionale:5": [
+    "mangerebbero"
+  ],
+  "mangiare:imperativo:1": [
+    "mangia"
+  ],
+  "mangiare:imperativo:2": [
+    "mangi"
+  ],
+  "mangiare:imperativo:3": [
+    "mangiamo"
+  ],
+  "mangiare:imperativo:4": [
+    "mangiate"
+  ],
+  "mangiare:imperativo:5": [
+    "mangino"
+  ],
+  "mangiare:congiuntivo:0": [
+    "mangi"
+  ],
+  "mangiare:congiuntivo:1": [
+    "mangi"
+  ],
+  "mangiare:congiuntivo:2": [
+    "mangi"
+  ],
+  "mangiare:congiuntivo:3": [
+    "mangiamo"
+  ],
+  "mangiare:congiuntivo:4": [
+    "mangiate"
+  ],
+  "mangiare:congiuntivo:5": [
+    "mangino"
+  ],
+  "bere:presente:0": [
+    "bevo"
+  ],
+  "bere:presente:1": [
+    "bevi"
+  ],
+  "bere:presente:2": [
+    "beve"
+  ],
+  "bere:presente:3": [
+    "beviamo"
+  ],
+  "bere:presente:4": [
+    "bevete"
+  ],
+  "bere:presente:5": [
+    "bevono"
+  ],
+  "bere:passato:0": [
+    "ho bevuto"
+  ],
+  "bere:passato:1": [
+    "hai bevuto"
+  ],
+  "bere:passato:2": [
+    "ha bevuto"
+  ],
+  "bere:passato:3": [
+    "abbiamo bevuto"
+  ],
+  "bere:passato:4": [
+    "avete bevuto"
+  ],
+  "bere:passato:5": [
+    "hanno bevuto"
+  ],
+  "bere:imperfetto:0": [
+    "bevevo"
+  ],
+  "bere:imperfetto:1": [
+    "bevevi"
+  ],
+  "bere:imperfetto:2": [
+    "beveva"
+  ],
+  "bere:imperfetto:3": [
+    "bevevamo"
+  ],
+  "bere:imperfetto:4": [
+    "bevevate"
+  ],
+  "bere:imperfetto:5": [
+    "bevevano"
+  ],
+  "bere:futuro:0": [
+    "berrò"
+  ],
+  "bere:futuro:1": [
+    "berrai"
+  ],
+  "bere:futuro:2": [
+    "berrà"
+  ],
+  "bere:futuro:3": [
+    "berremo"
+  ],
+  "bere:futuro:4": [
+    "berrete"
+  ],
+  "bere:futuro:5": [
+    "berranno"
+  ],
+  "bere:condizionale:0": [
+    "berrei"
+  ],
+  "bere:condizionale:1": [
+    "berresti"
+  ],
+  "bere:condizionale:2": [
+    "berrebbe"
+  ],
+  "bere:condizionale:3": [
+    "berremmo"
+  ],
+  "bere:condizionale:4": [
+    "berreste"
+  ],
+  "bere:condizionale:5": [
+    "berrebbero"
+  ],
+  "bere:imperativo:1": [
+    "bevi"
+  ],
+  "bere:imperativo:2": [
+    "beva"
+  ],
+  "bere:imperativo:3": [
+    "beviamo"
+  ],
+  "bere:imperativo:4": [
+    "bevete"
+  ],
+  "bere:imperativo:5": [
+    "bevano"
+  ],
+  "bere:congiuntivo:0": [
+    "beva"
+  ],
+  "bere:congiuntivo:1": [
+    "beva"
+  ],
+  "bere:congiuntivo:2": [
+    "beva"
+  ],
+  "bere:congiuntivo:3": [
+    "beviamo"
+  ],
+  "bere:congiuntivo:4": [
+    "beviate"
+  ],
+  "bere:congiuntivo:5": [
+    "bevano"
+  ],
+  "capire:presente:0": [
+    "capisco"
+  ],
+  "capire:presente:1": [
+    "capisci"
+  ],
+  "capire:presente:2": [
+    "capisce"
+  ],
+  "capire:presente:3": [
+    "capiamo"
+  ],
+  "capire:presente:4": [
+    "capite"
+  ],
+  "capire:presente:5": [
+    "capiscono"
+  ],
+  "capire:passato:0": [
+    "ho capito"
+  ],
+  "capire:passato:1": [
+    "hai capito"
+  ],
+  "capire:passato:2": [
+    "ha capito"
+  ],
+  "capire:passato:3": [
+    "abbiamo capito"
+  ],
+  "capire:passato:4": [
+    "avete capito"
+  ],
+  "capire:passato:5": [
+    "hanno capito"
+  ],
+  "capire:imperfetto:0": [
+    "capivo"
+  ],
+  "capire:imperfetto:1": [
+    "capivi"
+  ],
+  "capire:imperfetto:2": [
+    "capiva"
+  ],
+  "capire:imperfetto:3": [
+    "capivamo"
+  ],
+  "capire:imperfetto:4": [
+    "capivate"
+  ],
+  "capire:imperfetto:5": [
+    "capivano"
+  ],
+  "capire:futuro:0": [
+    "capirò"
+  ],
+  "capire:futuro:1": [
+    "capirai"
+  ],
+  "capire:futuro:2": [
+    "capirà"
+  ],
+  "capire:futuro:3": [
+    "capiremo"
+  ],
+  "capire:futuro:4": [
+    "capirete"
+  ],
+  "capire:futuro:5": [
+    "capiranno"
+  ],
+  "capire:condizionale:0": [
+    "capirei"
+  ],
+  "capire:condizionale:1": [
+    "capiresti"
+  ],
+  "capire:condizionale:2": [
+    "capirebbe"
+  ],
+  "capire:condizionale:3": [
+    "capiremmo"
+  ],
+  "capire:condizionale:4": [
+    "capireste"
+  ],
+  "capire:condizionale:5": [
+    "capirebbero"
+  ],
+  "capire:imperativo:1": [
+    "capisci"
+  ],
+  "capire:imperativo:2": [
+    "capisca"
+  ],
+  "capire:imperativo:3": [
+    "capiamo"
+  ],
+  "capire:imperativo:4": [
+    "capite"
+  ],
+  "capire:imperativo:5": [
+    "capiscano"
+  ],
+  "capire:congiuntivo:0": [
+    "capisca"
+  ],
+  "capire:congiuntivo:1": [
+    "capisca"
+  ],
+  "capire:congiuntivo:2": [
+    "capisca"
+  ],
+  "capire:congiuntivo:3": [
+    "capiamo"
+  ],
+  "capire:congiuntivo:4": [
+    "capiate"
+  ],
+  "capire:congiuntivo:5": [
+    "capiscano"
+  ],
+  "uscire:presente:0": [
+    "esco"
+  ],
+  "uscire:presente:1": [
+    "esci"
+  ],
+  "uscire:presente:2": [
+    "esce"
+  ],
+  "uscire:presente:3": [
+    "usciamo"
+  ],
+  "uscire:presente:4": [
+    "uscite"
+  ],
+  "uscire:presente:5": [
+    "escono"
+  ],
+  "uscire:passato:0": [
+    "sono uscito",
+    "sono uscita"
+  ],
+  "uscire:passato:1": [
+    "sei uscito",
+    "sei uscita"
+  ],
+  "uscire:passato:2": [
+    "è uscito",
+    "è uscita"
+  ],
+  "uscire:passato:3": [
+    "siamo usciti",
+    "siamo uscite"
+  ],
+  "uscire:passato:4": [
+    "siete usciti",
+    "siete uscite"
+  ],
+  "uscire:passato:5": [
+    "sono usciti",
+    "sono uscite"
+  ],
+  "uscire:imperfetto:0": [
+    "uscivo"
+  ],
+  "uscire:imperfetto:1": [
+    "uscivi"
+  ],
+  "uscire:imperfetto:2": [
+    "usciva"
+  ],
+  "uscire:imperfetto:3": [
+    "uscivamo"
+  ],
+  "uscire:imperfetto:4": [
+    "uscivate"
+  ],
+  "uscire:imperfetto:5": [
+    "uscivano"
+  ],
+  "uscire:futuro:0": [
+    "uscirò"
+  ],
+  "uscire:futuro:1": [
+    "uscirai"
+  ],
+  "uscire:futuro:2": [
+    "uscirà"
+  ],
+  "uscire:futuro:3": [
+    "usciremo"
+  ],
+  "uscire:futuro:4": [
+    "uscirete"
+  ],
+  "uscire:futuro:5": [
+    "usciranno"
+  ],
+  "uscire:condizionale:0": [
+    "uscirei"
+  ],
+  "uscire:condizionale:1": [
+    "usciresti"
+  ],
+  "uscire:condizionale:2": [
+    "uscirebbe"
+  ],
+  "uscire:condizionale:3": [
+    "usciremmo"
+  ],
+  "uscire:condizionale:4": [
+    "uscireste"
+  ],
+  "uscire:condizionale:5": [
+    "uscirebbero"
+  ],
+  "uscire:imperativo:1": [
+    "esci"
+  ],
+  "uscire:imperativo:2": [
+    "esca"
+  ],
+  "uscire:imperativo:3": [
+    "usciamo"
+  ],
+  "uscire:imperativo:4": [
+    "uscite"
+  ],
+  "uscire:imperativo:5": [
+    "escano"
+  ],
+  "uscire:congiuntivo:0": [
+    "esca"
+  ],
+  "uscire:congiuntivo:1": [
+    "esca"
+  ],
+  "uscire:congiuntivo:2": [
+    "esca"
+  ],
+  "uscire:congiuntivo:3": [
+    "usciamo"
+  ],
+  "uscire:congiuntivo:4": [
+    "usciate"
+  ],
+  "uscire:congiuntivo:5": [
+    "escano"
+  ],
+  "mettere:presente:0": [
+    "metto"
+  ],
+  "mettere:presente:1": [
+    "metti"
+  ],
+  "mettere:presente:2": [
+    "mette"
+  ],
+  "mettere:presente:3": [
+    "mettiamo"
+  ],
+  "mettere:presente:4": [
+    "mettete"
+  ],
+  "mettere:presente:5": [
+    "mettono"
+  ],
+  "mettere:passato:0": [
+    "ho messo"
+  ],
+  "mettere:passato:1": [
+    "hai messo"
+  ],
+  "mettere:passato:2": [
+    "ha messo"
+  ],
+  "mettere:passato:3": [
+    "abbiamo messo"
+  ],
+  "mettere:passato:4": [
+    "avete messo"
+  ],
+  "mettere:passato:5": [
+    "hanno messo"
+  ],
+  "mettere:imperfetto:0": [
+    "mettevo"
+  ],
+  "mettere:imperfetto:1": [
+    "mettevi"
+  ],
+  "mettere:imperfetto:2": [
+    "metteva"
+  ],
+  "mettere:imperfetto:3": [
+    "mettevamo"
+  ],
+  "mettere:imperfetto:4": [
+    "mettevate"
+  ],
+  "mettere:imperfetto:5": [
+    "mettevano"
+  ],
+  "mettere:futuro:0": [
+    "metterò"
+  ],
+  "mettere:futuro:1": [
+    "metterai"
+  ],
+  "mettere:futuro:2": [
+    "metterà"
+  ],
+  "mettere:futuro:3": [
+    "metteremo"
+  ],
+  "mettere:futuro:4": [
+    "metterete"
+  ],
+  "mettere:futuro:5": [
+    "metteranno"
+  ],
+  "mettere:condizionale:0": [
+    "metterei"
+  ],
+  "mettere:condizionale:1": [
+    "metteresti"
+  ],
+  "mettere:condizionale:2": [
+    "metterebbe"
+  ],
+  "mettere:condizionale:3": [
+    "metteremmo"
+  ],
+  "mettere:condizionale:4": [
+    "mettereste"
+  ],
+  "mettere:condizionale:5": [
+    "metterebbero"
+  ],
+  "mettere:imperativo:1": [
+    "metti"
+  ],
+  "mettere:imperativo:2": [
+    "metta"
+  ],
+  "mettere:imperativo:3": [
+    "mettiamo"
+  ],
+  "mettere:imperativo:4": [
+    "mettete"
+  ],
+  "mettere:imperativo:5": [
+    "mettano"
+  ],
+  "mettere:congiuntivo:0": [
+    "metta"
+  ],
+  "mettere:congiuntivo:1": [
+    "metta"
+  ],
+  "mettere:congiuntivo:2": [
+    "metta"
+  ],
+  "mettere:congiuntivo:3": [
+    "mettiamo"
+  ],
+  "mettere:congiuntivo:4": [
+    "mettiate"
+  ],
+  "mettere:congiuntivo:5": [
+    "mettano"
+  ],
+  "aprire:presente:0": [
+    "apro"
+  ],
+  "aprire:presente:1": [
+    "apri"
+  ],
+  "aprire:presente:2": [
+    "apre"
+  ],
+  "aprire:presente:3": [
+    "apriamo"
+  ],
+  "aprire:presente:4": [
+    "aprite"
+  ],
+  "aprire:presente:5": [
+    "aprono"
+  ],
+  "aprire:passato:0": [
+    "ho aperto"
+  ],
+  "aprire:passato:1": [
+    "hai aperto"
+  ],
+  "aprire:passato:2": [
+    "ha aperto"
+  ],
+  "aprire:passato:3": [
+    "abbiamo aperto"
+  ],
+  "aprire:passato:4": [
+    "avete aperto"
+  ],
+  "aprire:passato:5": [
+    "hanno aperto"
+  ],
+  "aprire:imperfetto:0": [
+    "aprivo"
+  ],
+  "aprire:imperfetto:1": [
+    "aprivi"
+  ],
+  "aprire:imperfetto:2": [
+    "apriva"
+  ],
+  "aprire:imperfetto:3": [
+    "aprivamo"
+  ],
+  "aprire:imperfetto:4": [
+    "aprivate"
+  ],
+  "aprire:imperfetto:5": [
+    "aprivano"
+  ],
+  "aprire:futuro:0": [
+    "aprirò"
+  ],
+  "aprire:futuro:1": [
+    "aprirai"
+  ],
+  "aprire:futuro:2": [
+    "aprirà"
+  ],
+  "aprire:futuro:3": [
+    "apriremo"
+  ],
+  "aprire:futuro:4": [
+    "aprirete"
+  ],
+  "aprire:futuro:5": [
+    "apriranno"
+  ],
+  "aprire:condizionale:0": [
+    "aprirei"
+  ],
+  "aprire:condizionale:1": [
+    "apriresti"
+  ],
+  "aprire:condizionale:2": [
+    "aprirebbe"
+  ],
+  "aprire:condizionale:3": [
+    "apriremmo"
+  ],
+  "aprire:condizionale:4": [
+    "aprireste"
+  ],
+  "aprire:condizionale:5": [
+    "aprirebbero"
+  ],
+  "aprire:imperativo:1": [
+    "apri"
+  ],
+  "aprire:imperativo:2": [
+    "apra"
+  ],
+  "aprire:imperativo:3": [
+    "apriamo"
+  ],
+  "aprire:imperativo:4": [
+    "aprite"
+  ],
+  "aprire:imperativo:5": [
+    "aprano"
+  ],
+  "aprire:congiuntivo:0": [
+    "apra"
+  ],
+  "aprire:congiuntivo:1": [
+    "apra"
+  ],
+  "aprire:congiuntivo:2": [
+    "apra"
+  ],
+  "aprire:congiuntivo:3": [
+    "apriamo"
+  ],
+  "aprire:congiuntivo:4": [
+    "apriate"
+  ],
+  "aprire:congiuntivo:5": [
+    "aprano"
+  ],
+  "conoscere:presente:0": [
+    "conosco"
+  ],
+  "conoscere:presente:1": [
+    "conosci"
+  ],
+  "conoscere:presente:2": [
+    "conosce"
+  ],
+  "conoscere:presente:3": [
+    "conosciamo"
+  ],
+  "conoscere:presente:4": [
+    "conoscete"
+  ],
+  "conoscere:presente:5": [
+    "conoscono"
+  ],
+  "conoscere:passato:0": [
+    "ho conosciuto"
+  ],
+  "conoscere:passato:1": [
+    "hai conosciuto"
+  ],
+  "conoscere:passato:2": [
+    "ha conosciuto"
+  ],
+  "conoscere:passato:3": [
+    "abbiamo conosciuto"
+  ],
+  "conoscere:passato:4": [
+    "avete conosciuto"
+  ],
+  "conoscere:passato:5": [
+    "hanno conosciuto"
+  ],
+  "conoscere:imperfetto:0": [
+    "conoscevo"
+  ],
+  "conoscere:imperfetto:1": [
+    "conoscevi"
+  ],
+  "conoscere:imperfetto:2": [
+    "conosceva"
+  ],
+  "conoscere:imperfetto:3": [
+    "conoscevamo"
+  ],
+  "conoscere:imperfetto:4": [
+    "conoscevate"
+  ],
+  "conoscere:imperfetto:5": [
+    "conoscevano"
+  ],
+  "conoscere:futuro:0": [
+    "conoscerò"
+  ],
+  "conoscere:futuro:1": [
+    "conoscerai"
+  ],
+  "conoscere:futuro:2": [
+    "conoscerà"
+  ],
+  "conoscere:futuro:3": [
+    "conosceremo"
+  ],
+  "conoscere:futuro:4": [
+    "conoscerete"
+  ],
+  "conoscere:futuro:5": [
+    "conosceranno"
+  ],
+  "conoscere:condizionale:0": [
+    "conoscerei"
+  ],
+  "conoscere:condizionale:1": [
+    "conosceresti"
+  ],
+  "conoscere:condizionale:2": [
+    "conoscerebbe"
+  ],
+  "conoscere:condizionale:3": [
+    "conosceremmo"
+  ],
+  "conoscere:condizionale:4": [
+    "conoscereste"
+  ],
+  "conoscere:condizionale:5": [
+    "conoscerebbero"
+  ],
+  "conoscere:imperativo:1": [
+    "conosci"
+  ],
+  "conoscere:imperativo:2": [
+    "conosca"
+  ],
+  "conoscere:imperativo:3": [
+    "conosciamo"
+  ],
+  "conoscere:imperativo:4": [
+    "conoscete"
+  ],
+  "conoscere:imperativo:5": [
+    "conoscano"
+  ],
+  "conoscere:congiuntivo:0": [
+    "conosca"
+  ],
+  "conoscere:congiuntivo:1": [
+    "conosca"
+  ],
+  "conoscere:congiuntivo:2": [
+    "conosca"
+  ],
+  "conoscere:congiuntivo:3": [
+    "conosciamo"
+  ],
+  "conoscere:congiuntivo:4": [
+    "conosciate"
+  ],
+  "conoscere:congiuntivo:5": [
+    "conoscano"
+  ],
+  "chiedere:presente:0": [
+    "chiedo"
+  ],
+  "chiedere:presente:1": [
+    "chiedi"
+  ],
+  "chiedere:presente:2": [
+    "chiede"
+  ],
+  "chiedere:presente:3": [
+    "chiediamo"
+  ],
+  "chiedere:presente:4": [
+    "chiedete"
+  ],
+  "chiedere:presente:5": [
+    "chiedono"
+  ],
+  "chiedere:passato:0": [
+    "ho chiesto"
+  ],
+  "chiedere:passato:1": [
+    "hai chiesto"
+  ],
+  "chiedere:passato:2": [
+    "ha chiesto"
+  ],
+  "chiedere:passato:3": [
+    "abbiamo chiesto"
+  ],
+  "chiedere:passato:4": [
+    "avete chiesto"
+  ],
+  "chiedere:passato:5": [
+    "hanno chiesto"
+  ],
+  "chiedere:imperfetto:0": [
+    "chiedevo"
+  ],
+  "chiedere:imperfetto:1": [
+    "chiedevi"
+  ],
+  "chiedere:imperfetto:2": [
+    "chiedeva"
+  ],
+  "chiedere:imperfetto:3": [
+    "chiedevamo"
+  ],
+  "chiedere:imperfetto:4": [
+    "chiedevate"
+  ],
+  "chiedere:imperfetto:5": [
+    "chiedevano"
+  ],
+  "chiedere:futuro:0": [
+    "chiederò"
+  ],
+  "chiedere:futuro:1": [
+    "chiederai"
+  ],
+  "chiedere:futuro:2": [
+    "chiederà"
+  ],
+  "chiedere:futuro:3": [
+    "chiederemo"
+  ],
+  "chiedere:futuro:4": [
+    "chiederete"
+  ],
+  "chiedere:futuro:5": [
+    "chiederanno"
+  ],
+  "chiedere:condizionale:0": [
+    "chiederei"
+  ],
+  "chiedere:condizionale:1": [
+    "chiederesti"
+  ],
+  "chiedere:condizionale:2": [
+    "chiederebbe"
+  ],
+  "chiedere:condizionale:3": [
+    "chiederemmo"
+  ],
+  "chiedere:condizionale:4": [
+    "chiedereste"
+  ],
+  "chiedere:condizionale:5": [
+    "chiederebbero"
+  ],
+  "chiedere:imperativo:1": [
+    "chiedi"
+  ],
+  "chiedere:imperativo:2": [
+    "chieda"
+  ],
+  "chiedere:imperativo:3": [
+    "chiediamo"
+  ],
+  "chiedere:imperativo:4": [
+    "chiedete"
+  ],
+  "chiedere:imperativo:5": [
+    "chiedano"
+  ],
+  "chiedere:congiuntivo:0": [
+    "chieda"
+  ],
+  "chiedere:congiuntivo:1": [
+    "chieda"
+  ],
+  "chiedere:congiuntivo:2": [
+    "chieda"
+  ],
+  "chiedere:congiuntivo:3": [
+    "chiediamo"
+  ],
+  "chiedere:congiuntivo:4": [
+    "chiediate"
+  ],
+  "chiedere:congiuntivo:5": [
+    "chiedano"
+  ],
+  "perdere:presente:0": [
+    "perdo"
+  ],
+  "perdere:presente:1": [
+    "perdi"
+  ],
+  "perdere:presente:2": [
+    "perde"
+  ],
+  "perdere:presente:3": [
+    "perdiamo"
+  ],
+  "perdere:presente:4": [
+    "perdete"
+  ],
+  "perdere:presente:5": [
+    "perdono"
+  ],
+  "perdere:passato:0": [
+    "ho perso",
+    "ho perduto"
+  ],
+  "perdere:passato:1": [
+    "hai perso",
+    "hai perduto"
+  ],
+  "perdere:passato:2": [
+    "ha perso",
+    "ha perduto"
+  ],
+  "perdere:passato:3": [
+    "abbiamo perso",
+    "abbiamo perduto"
+  ],
+  "perdere:passato:4": [
+    "avete perso",
+    "avete perduto"
+  ],
+  "perdere:passato:5": [
+    "hanno perso",
+    "hanno perduto"
+  ],
+  "perdere:imperfetto:0": [
+    "perdevo"
+  ],
+  "perdere:imperfetto:1": [
+    "perdevi"
+  ],
+  "perdere:imperfetto:2": [
+    "perdeva"
+  ],
+  "perdere:imperfetto:3": [
+    "perdevamo"
+  ],
+  "perdere:imperfetto:4": [
+    "perdevate"
+  ],
+  "perdere:imperfetto:5": [
+    "perdevano"
+  ],
+  "perdere:futuro:0": [
+    "perderò"
+  ],
+  "perdere:futuro:1": [
+    "perderai"
+  ],
+  "perdere:futuro:2": [
+    "perderà"
+  ],
+  "perdere:futuro:3": [
+    "perderemo"
+  ],
+  "perdere:futuro:4": [
+    "perderete"
+  ],
+  "perdere:futuro:5": [
+    "perderanno"
+  ],
+  "perdere:condizionale:0": [
+    "perderei"
+  ],
+  "perdere:condizionale:1": [
+    "perderesti"
+  ],
+  "perdere:condizionale:2": [
+    "perderebbe"
+  ],
+  "perdere:condizionale:3": [
+    "perderemmo"
+  ],
+  "perdere:condizionale:4": [
+    "perdereste"
+  ],
+  "perdere:condizionale:5": [
+    "perderebbero"
+  ],
+  "perdere:imperativo:1": [
+    "perdi"
+  ],
+  "perdere:imperativo:2": [
+    "perda"
+  ],
+  "perdere:imperativo:3": [
+    "perdiamo"
+  ],
+  "perdere:imperativo:4": [
+    "perdete"
+  ],
+  "perdere:imperativo:5": [
+    "perdano"
+  ],
+  "perdere:congiuntivo:0": [
+    "perda"
+  ],
+  "perdere:congiuntivo:1": [
+    "perda"
+  ],
+  "perdere:congiuntivo:2": [
+    "perda"
+  ],
+  "perdere:congiuntivo:3": [
+    "perdiamo"
+  ],
+  "perdere:congiuntivo:4": [
+    "perdiate"
+  ],
+  "perdere:congiuntivo:5": [
+    "perdano"
+  ],
+  "rispondere:presente:0": [
+    "rispondo"
+  ],
+  "rispondere:presente:1": [
+    "rispondi"
+  ],
+  "rispondere:presente:2": [
+    "risponde"
+  ],
+  "rispondere:presente:3": [
+    "rispondiamo"
+  ],
+  "rispondere:presente:4": [
+    "rispondete"
+  ],
+  "rispondere:presente:5": [
+    "rispondono"
+  ],
+  "rispondere:passato:0": [
+    "ho risposto"
+  ],
+  "rispondere:passato:1": [
+    "hai risposto"
+  ],
+  "rispondere:passato:2": [
+    "ha risposto"
+  ],
+  "rispondere:passato:3": [
+    "abbiamo risposto"
+  ],
+  "rispondere:passato:4": [
+    "avete risposto"
+  ],
+  "rispondere:passato:5": [
+    "hanno risposto"
+  ],
+  "rispondere:imperfetto:0": [
+    "rispondevo"
+  ],
+  "rispondere:imperfetto:1": [
+    "rispondevi"
+  ],
+  "rispondere:imperfetto:2": [
+    "rispondeva"
+  ],
+  "rispondere:imperfetto:3": [
+    "rispondevamo"
+  ],
+  "rispondere:imperfetto:4": [
+    "rispondevate"
+  ],
+  "rispondere:imperfetto:5": [
+    "rispondevano"
+  ],
+  "rispondere:futuro:0": [
+    "risponderò"
+  ],
+  "rispondere:futuro:1": [
+    "risponderai"
+  ],
+  "rispondere:futuro:2": [
+    "risponderà"
+  ],
+  "rispondere:futuro:3": [
+    "risponderemo"
+  ],
+  "rispondere:futuro:4": [
+    "risponderete"
+  ],
+  "rispondere:futuro:5": [
+    "risponderanno"
+  ],
+  "rispondere:condizionale:0": [
+    "risponderei"
+  ],
+  "rispondere:condizionale:1": [
+    "risponderesti"
+  ],
+  "rispondere:condizionale:2": [
+    "risponderebbe"
+  ],
+  "rispondere:condizionale:3": [
+    "risponderemmo"
+  ],
+  "rispondere:condizionale:4": [
+    "rispondereste"
+  ],
+  "rispondere:condizionale:5": [
+    "risponderebbero"
+  ],
+  "rispondere:imperativo:1": [
+    "rispondi"
+  ],
+  "rispondere:imperativo:2": [
+    "risponda"
+  ],
+  "rispondere:imperativo:3": [
+    "rispondiamo"
+  ],
+  "rispondere:imperativo:4": [
+    "rispondete"
+  ],
+  "rispondere:imperativo:5": [
+    "rispondano"
+  ],
+  "rispondere:congiuntivo:0": [
+    "risponda"
+  ],
+  "rispondere:congiuntivo:1": [
+    "risponda"
+  ],
+  "rispondere:congiuntivo:2": [
+    "risponda"
+  ],
+  "rispondere:congiuntivo:3": [
+    "rispondiamo"
+  ],
+  "rispondere:congiuntivo:4": [
+    "rispondiate"
+  ],
+  "rispondere:congiuntivo:5": [
+    "rispondano"
+  ],
+  "vivere:presente:0": [
+    "vivo"
+  ],
+  "vivere:presente:1": [
+    "vivi"
+  ],
+  "vivere:presente:2": [
+    "vive"
+  ],
+  "vivere:presente:3": [
+    "viviamo"
+  ],
+  "vivere:presente:4": [
+    "vivete"
+  ],
+  "vivere:presente:5": [
+    "vivono"
+  ],
+  "vivere:passato:0": [
+    "ho vissuto"
+  ],
+  "vivere:passato:1": [
+    "hai vissuto"
+  ],
+  "vivere:passato:2": [
+    "ha vissuto"
+  ],
+  "vivere:passato:3": [
+    "abbiamo vissuto"
+  ],
+  "vivere:passato:4": [
+    "avete vissuto"
+  ],
+  "vivere:passato:5": [
+    "hanno vissuto"
+  ],
+  "vivere:imperfetto:0": [
+    "vivevo"
+  ],
+  "vivere:imperfetto:1": [
+    "vivevi"
+  ],
+  "vivere:imperfetto:2": [
+    "viveva"
+  ],
+  "vivere:imperfetto:3": [
+    "vivevamo"
+  ],
+  "vivere:imperfetto:4": [
+    "vivevate"
+  ],
+  "vivere:imperfetto:5": [
+    "vivevano"
+  ],
+  "vivere:futuro:0": [
+    "vivrò"
+  ],
+  "vivere:futuro:1": [
+    "vivrai"
+  ],
+  "vivere:futuro:2": [
+    "vivrà"
+  ],
+  "vivere:futuro:3": [
+    "vivremo"
+  ],
+  "vivere:futuro:4": [
+    "vivrete"
+  ],
+  "vivere:futuro:5": [
+    "vivranno"
+  ],
+  "vivere:condizionale:0": [
+    "vivrei"
+  ],
+  "vivere:condizionale:1": [
+    "vivresti"
+  ],
+  "vivere:condizionale:2": [
+    "vivrebbe"
+  ],
+  "vivere:condizionale:3": [
+    "vivremmo"
+  ],
+  "vivere:condizionale:4": [
+    "vivreste"
+  ],
+  "vivere:condizionale:5": [
+    "vivrebbero"
+  ],
+  "vivere:imperativo:1": [
+    "vivi"
+  ],
+  "vivere:imperativo:2": [
+    "viva"
+  ],
+  "vivere:imperativo:3": [
+    "viviamo"
+  ],
+  "vivere:imperativo:4": [
+    "vivete"
+  ],
+  "vivere:imperativo:5": [
+    "vivano"
+  ],
+  "vivere:congiuntivo:0": [
+    "viva"
+  ],
+  "vivere:congiuntivo:1": [
+    "viva"
+  ],
+  "vivere:congiuntivo:2": [
+    "viva"
+  ],
+  "vivere:congiuntivo:3": [
+    "viviamo"
+  ],
+  "vivere:congiuntivo:4": [
+    "viviate"
+  ],
+  "vivere:congiuntivo:5": [
+    "vivano"
+  ],
+  "imparare:presente:0": [
+    "imparo"
+  ],
+  "imparare:presente:1": [
+    "impari"
+  ],
+  "imparare:presente:2": [
+    "impara"
+  ],
+  "imparare:presente:3": [
+    "impariamo"
+  ],
+  "imparare:presente:4": [
+    "imparate"
+  ],
+  "imparare:presente:5": [
+    "imparano"
+  ],
+  "imparare:passato:0": [
+    "ho imparato"
+  ],
+  "imparare:passato:1": [
+    "hai imparato"
+  ],
+  "imparare:passato:2": [
+    "ha imparato"
+  ],
+  "imparare:passato:3": [
+    "abbiamo imparato"
+  ],
+  "imparare:passato:4": [
+    "avete imparato"
+  ],
+  "imparare:passato:5": [
+    "hanno imparato"
+  ],
+  "imparare:imperfetto:0": [
+    "imparavo"
+  ],
+  "imparare:imperfetto:1": [
+    "imparavi"
+  ],
+  "imparare:imperfetto:2": [
+    "imparava"
+  ],
+  "imparare:imperfetto:3": [
+    "imparavamo"
+  ],
+  "imparare:imperfetto:4": [
+    "imparavate"
+  ],
+  "imparare:imperfetto:5": [
+    "imparavano"
+  ],
+  "imparare:futuro:0": [
+    "imparerò"
+  ],
+  "imparare:futuro:1": [
+    "imparerai"
+  ],
+  "imparare:futuro:2": [
+    "imparerà"
+  ],
+  "imparare:futuro:3": [
+    "impareremo"
+  ],
+  "imparare:futuro:4": [
+    "imparerete"
+  ],
+  "imparare:futuro:5": [
+    "impareranno"
+  ],
+  "imparare:condizionale:0": [
+    "imparerei"
+  ],
+  "imparare:condizionale:1": [
+    "impareresti"
+  ],
+  "imparare:condizionale:2": [
+    "imparerebbe"
+  ],
+  "imparare:condizionale:3": [
+    "impareremmo"
+  ],
+  "imparare:condizionale:4": [
+    "imparereste"
+  ],
+  "imparare:condizionale:5": [
+    "imparerebbero"
+  ],
+  "imparare:imperativo:1": [
+    "impara"
+  ],
+  "imparare:imperativo:2": [
+    "impari"
+  ],
+  "imparare:imperativo:3": [
+    "impariamo"
+  ],
+  "imparare:imperativo:4": [
+    "imparate"
+  ],
+  "imparare:imperativo:5": [
+    "imparino"
+  ],
+  "imparare:congiuntivo:0": [
+    "impari"
+  ],
+  "imparare:congiuntivo:1": [
+    "impari"
+  ],
+  "imparare:congiuntivo:2": [
+    "impari"
+  ],
+  "imparare:congiuntivo:3": [
+    "impariamo"
+  ],
+  "imparare:congiuntivo:4": [
+    "impariate"
+  ],
+  "imparare:congiuntivo:5": [
+    "imparino"
+  ],
+  "dormire:presente:0": [
+    "dormo"
+  ],
+  "dormire:presente:1": [
+    "dormi"
+  ],
+  "dormire:presente:2": [
+    "dorme"
+  ],
+  "dormire:presente:3": [
+    "dormiamo"
+  ],
+  "dormire:presente:4": [
+    "dormite"
+  ],
+  "dormire:presente:5": [
+    "dormono"
+  ],
+  "dormire:passato:0": [
+    "ho dormito"
+  ],
+  "dormire:passato:1": [
+    "hai dormito"
+  ],
+  "dormire:passato:2": [
+    "ha dormito"
+  ],
+  "dormire:passato:3": [
+    "abbiamo dormito"
+  ],
+  "dormire:passato:4": [
+    "avete dormito"
+  ],
+  "dormire:passato:5": [
+    "hanno dormito"
+  ],
+  "dormire:imperfetto:0": [
+    "dormivo"
+  ],
+  "dormire:imperfetto:1": [
+    "dormivi"
+  ],
+  "dormire:imperfetto:2": [
+    "dormiva"
+  ],
+  "dormire:imperfetto:3": [
+    "dormivamo"
+  ],
+  "dormire:imperfetto:4": [
+    "dormivate"
+  ],
+  "dormire:imperfetto:5": [
+    "dormivano"
+  ],
+  "dormire:futuro:0": [
+    "dormirò"
+  ],
+  "dormire:futuro:1": [
+    "dormirai"
+  ],
+  "dormire:futuro:2": [
+    "dormirà"
+  ],
+  "dormire:futuro:3": [
+    "dormiremo"
+  ],
+  "dormire:futuro:4": [
+    "dormirete"
+  ],
+  "dormire:futuro:5": [
+    "dormiranno"
+  ],
+  "dormire:condizionale:0": [
+    "dormirei"
+  ],
+  "dormire:condizionale:1": [
+    "dormiresti"
+  ],
+  "dormire:condizionale:2": [
+    "dormirebbe"
+  ],
+  "dormire:condizionale:3": [
+    "dormiremmo"
+  ],
+  "dormire:condizionale:4": [
+    "dormireste"
+  ],
+  "dormire:condizionale:5": [
+    "dormirebbero"
+  ],
+  "dormire:imperativo:1": [
+    "dormi"
+  ],
+  "dormire:imperativo:2": [
+    "dorma"
+  ],
+  "dormire:imperativo:3": [
+    "dormiamo"
+  ],
+  "dormire:imperativo:4": [
+    "dormite"
+  ],
+  "dormire:imperativo:5": [
+    "dormano"
+  ],
+  "dormire:congiuntivo:0": [
+    "dorma"
+  ],
+  "dormire:congiuntivo:1": [
+    "dorma"
+  ],
+  "dormire:congiuntivo:2": [
+    "dorma"
+  ],
+  "dormire:congiuntivo:3": [
+    "dormiamo"
+  ],
+  "dormire:congiuntivo:4": [
+    "dormiate"
+  ],
+  "dormire:congiuntivo:5": [
+    "dormano"
+  ],
+  "tornare:presente:0": [
+    "torno"
+  ],
+  "tornare:presente:1": [
+    "torni"
+  ],
+  "tornare:presente:2": [
+    "torna"
+  ],
+  "tornare:presente:3": [
+    "torniamo"
+  ],
+  "tornare:presente:4": [
+    "tornate"
+  ],
+  "tornare:presente:5": [
+    "tornano"
+  ],
+  "tornare:passato:0": [
+    "sono tornato",
+    "sono tornata"
+  ],
+  "tornare:passato:1": [
+    "sei tornato",
+    "sei tornata"
+  ],
+  "tornare:passato:2": [
+    "è tornato",
+    "è tornata"
+  ],
+  "tornare:passato:3": [
+    "siamo tornati",
+    "siamo tornate"
+  ],
+  "tornare:passato:4": [
+    "siete tornati",
+    "siete tornate"
+  ],
+  "tornare:passato:5": [
+    "sono tornati",
+    "sono tornate"
+  ],
+  "tornare:imperfetto:0": [
+    "tornavo"
+  ],
+  "tornare:imperfetto:1": [
+    "tornavi"
+  ],
+  "tornare:imperfetto:2": [
+    "tornava"
+  ],
+  "tornare:imperfetto:3": [
+    "tornavamo"
+  ],
+  "tornare:imperfetto:4": [
+    "tornavate"
+  ],
+  "tornare:imperfetto:5": [
+    "tornavano"
+  ],
+  "tornare:futuro:0": [
+    "tornerò"
+  ],
+  "tornare:futuro:1": [
+    "tornerai"
+  ],
+  "tornare:futuro:2": [
+    "tornerà"
+  ],
+  "tornare:futuro:3": [
+    "torneremo"
+  ],
+  "tornare:futuro:4": [
+    "tornerete"
+  ],
+  "tornare:futuro:5": [
+    "torneranno"
+  ],
+  "tornare:condizionale:0": [
+    "tornerei"
+  ],
+  "tornare:condizionale:1": [
+    "torneresti"
+  ],
+  "tornare:condizionale:2": [
+    "tornerebbe"
+  ],
+  "tornare:condizionale:3": [
+    "torneremmo"
+  ],
+  "tornare:condizionale:4": [
+    "tornereste"
+  ],
+  "tornare:condizionale:5": [
+    "tornerebbero"
+  ],
+  "tornare:imperativo:1": [
+    "torna"
+  ],
+  "tornare:imperativo:2": [
+    "torni"
+  ],
+  "tornare:imperativo:3": [
+    "torniamo"
+  ],
+  "tornare:imperativo:4": [
+    "tornate"
+  ],
+  "tornare:imperativo:5": [
+    "tornino"
+  ],
+  "tornare:congiuntivo:0": [
+    "torni"
+  ],
+  "tornare:congiuntivo:1": [
+    "torni"
+  ],
+  "tornare:congiuntivo:2": [
+    "torni"
+  ],
+  "tornare:congiuntivo:3": [
+    "torniamo"
+  ],
+  "tornare:congiuntivo:4": [
+    "torniate"
+  ],
+  "tornare:congiuntivo:5": [
+    "tornino"
+  ],
+  "arrivare:presente:0": [
+    "arrivo"
+  ],
+  "arrivare:presente:1": [
+    "arrivi"
+  ],
+  "arrivare:presente:2": [
+    "arriva"
+  ],
+  "arrivare:presente:3": [
+    "arriviamo"
+  ],
+  "arrivare:presente:4": [
+    "arrivate"
+  ],
+  "arrivare:presente:5": [
+    "arrivano"
+  ],
+  "arrivare:passato:0": [
+    "sono arrivato",
+    "sono arrivata"
+  ],
+  "arrivare:passato:1": [
+    "sei arrivato",
+    "sei arrivata"
+  ],
+  "arrivare:passato:2": [
+    "è arrivato",
+    "è arrivata"
+  ],
+  "arrivare:passato:3": [
+    "siamo arrivati",
+    "siamo arrivate"
+  ],
+  "arrivare:passato:4": [
+    "siete arrivati",
+    "siete arrivate"
+  ],
+  "arrivare:passato:5": [
+    "sono arrivati",
+    "sono arrivate"
+  ],
+  "arrivare:imperfetto:0": [
+    "arrivavo"
+  ],
+  "arrivare:imperfetto:1": [
+    "arrivavi"
+  ],
+  "arrivare:imperfetto:2": [
+    "arrivava"
+  ],
+  "arrivare:imperfetto:3": [
+    "arrivavamo"
+  ],
+  "arrivare:imperfetto:4": [
+    "arrivavate"
+  ],
+  "arrivare:imperfetto:5": [
+    "arrivavano"
+  ],
+  "arrivare:futuro:0": [
+    "arriverò"
+  ],
+  "arrivare:futuro:1": [
+    "arriverai"
+  ],
+  "arrivare:futuro:2": [
+    "arriverà"
+  ],
+  "arrivare:futuro:3": [
+    "arriveremo"
+  ],
+  "arrivare:futuro:4": [
+    "arriverete"
+  ],
+  "arrivare:futuro:5": [
+    "arriveranno"
+  ],
+  "arrivare:condizionale:0": [
+    "arriverei"
+  ],
+  "arrivare:condizionale:1": [
+    "arriveresti"
+  ],
+  "arrivare:condizionale:2": [
+    "arriverebbe"
+  ],
+  "arrivare:condizionale:3": [
+    "arriveremmo"
+  ],
+  "arrivare:condizionale:4": [
+    "arrivereste"
+  ],
+  "arrivare:condizionale:5": [
+    "arriverebbero"
+  ],
+  "arrivare:imperativo:1": [
+    "arriva"
+  ],
+  "arrivare:imperativo:2": [
+    "arrivi"
+  ],
+  "arrivare:imperativo:3": [
+    "arriviamo"
+  ],
+  "arrivare:imperativo:4": [
+    "arrivate"
+  ],
+  "arrivare:imperativo:5": [
+    "arrivino"
+  ],
+  "arrivare:congiuntivo:0": [
+    "arrivi"
+  ],
+  "arrivare:congiuntivo:1": [
+    "arrivi"
+  ],
+  "arrivare:congiuntivo:2": [
+    "arrivi"
+  ],
+  "arrivare:congiuntivo:3": [
+    "arriviamo"
+  ],
+  "arrivare:congiuntivo:4": [
+    "arriviate"
+  ],
+  "arrivare:congiuntivo:5": [
+    "arrivino"
+  ],
+  "svegliarsi:presente:0": [
+    "mi sveglio"
+  ],
+  "svegliarsi:presente:1": [
+    "ti svegli"
+  ],
+  "svegliarsi:presente:2": [
+    "si sveglia"
+  ],
+  "svegliarsi:presente:3": [
+    "ci svegliamo"
+  ],
+  "svegliarsi:presente:4": [
+    "vi svegliate"
+  ],
+  "svegliarsi:presente:5": [
+    "si svegliano"
+  ],
+  "svegliarsi:passato:0": [
+    "mi sono svegliato",
+    "mi sono svegliata"
+  ],
+  "svegliarsi:passato:1": [
+    "ti sei svegliato",
+    "ti sei svegliata"
+  ],
+  "svegliarsi:passato:2": [
+    "si è svegliato",
+    "si è svegliata"
+  ],
+  "svegliarsi:passato:3": [
+    "ci siamo svegliati",
+    "ci siamo svegliate"
+  ],
+  "svegliarsi:passato:4": [
+    "vi siete svegliati",
+    "vi siete svegliate"
+  ],
+  "svegliarsi:passato:5": [
+    "si sono svegliati",
+    "si sono svegliate"
+  ],
+  "svegliarsi:imperfetto:0": [
+    "mi svegliavo"
+  ],
+  "svegliarsi:imperfetto:1": [
+    "ti svegliavi"
+  ],
+  "svegliarsi:imperfetto:2": [
+    "si svegliava"
+  ],
+  "svegliarsi:imperfetto:3": [
+    "ci svegliavamo"
+  ],
+  "svegliarsi:imperfetto:4": [
+    "vi svegliavate"
+  ],
+  "svegliarsi:imperfetto:5": [
+    "si svegliavano"
+  ],
+  "svegliarsi:futuro:0": [
+    "mi sveglierò"
+  ],
+  "svegliarsi:futuro:1": [
+    "ti sveglierai"
+  ],
+  "svegliarsi:futuro:2": [
+    "si sveglierà"
+  ],
+  "svegliarsi:futuro:3": [
+    "ci sveglieremo"
+  ],
+  "svegliarsi:futuro:4": [
+    "vi sveglierete"
+  ],
+  "svegliarsi:futuro:5": [
+    "si sveglieranno"
+  ],
+  "svegliarsi:condizionale:0": [
+    "mi sveglierei"
+  ],
+  "svegliarsi:condizionale:1": [
+    "ti sveglieresti"
+  ],
+  "svegliarsi:condizionale:2": [
+    "si sveglierebbe"
+  ],
+  "svegliarsi:condizionale:3": [
+    "ci sveglieremmo"
+  ],
+  "svegliarsi:condizionale:4": [
+    "vi svegliereste"
+  ],
+  "svegliarsi:condizionale:5": [
+    "si sveglierebbero"
+  ],
+  "svegliarsi:imperativo:1": [
+    "svegliati"
+  ],
+  "svegliarsi:imperativo:2": [
+    "si svegli"
+  ],
+  "svegliarsi:imperativo:3": [
+    "svegliamoci"
+  ],
+  "svegliarsi:imperativo:4": [
+    "svegliatevi"
+  ],
+  "svegliarsi:imperativo:5": [
+    "si sveglino"
+  ],
+  "svegliarsi:congiuntivo:0": [
+    "mi svegli"
+  ],
+  "svegliarsi:congiuntivo:1": [
+    "ti svegli"
+  ],
+  "svegliarsi:congiuntivo:2": [
+    "si svegli"
+  ],
+  "svegliarsi:congiuntivo:3": [
+    "ci svegliamo"
+  ],
+  "svegliarsi:congiuntivo:4": [
+    "vi svegliate"
+  ],
+  "svegliarsi:congiuntivo:5": [
+    "si sveglino"
+  ]
+}

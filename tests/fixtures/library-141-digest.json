@@ -1,0 +1,14 @@
+{
+  "tenses": [
+    "presente",
+    "passato",
+    "imperfetto",
+    "futuro",
+    "condizionale",
+    "imperativo",
+    "congiuntivo"
+  ],
+  "verbs": 12825,
+  "cards": 504242,
+  "sha256": "47e5710fa6432b8b8857621ee7bb33fbd052f3127d5728c345e4770ef63c9828"
+}
