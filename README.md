@@ -1,4 +1,4 @@
-# <img src="public/coniugo-icon-192.png" alt="" width="52" height="52" align="middle"> Coniugo
+# <img src="public/coniugo-icon-192.png" alt="" width="52" height="52" align="absmiddle"> Coniugo
 
 Practice Italian conjugations one flashcard at a time. Read the person and tense, try the form aloud or type it, then reveal the answer. For example, **lei / lui · passato prossimo** with **andare** gives **è andata / andato**.
 
