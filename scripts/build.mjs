@@ -2,10 +2,16 @@ import { build } from "esbuild";
 import { mkdir, copyFile, cp, writeFile, readFile } from "node:fs/promises";
 import { resolve, join } from "node:path";
 import { gzipSync } from "node:zlib";
-import { catalogAsJSON } from './catalog-json.mjs';
+import { createHash } from 'node:crypto';
+import catalog from '../src/catalog.mjs';
 const { version } = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8"));
 const out = resolve(process.env.VERB_BUILD_DIR || "dist");
 await mkdir(out, { recursive: true });
+const dictionary = JSON.stringify(catalog);
+const hash = createHash('sha256').update(dictionary).digest('hex');
+const file = 'catalog-' + hash + '.json';
+await writeFile(join(out, file), dictionary);
+await writeFile(join(out, file + '.gz'), gzipSync(dictionary, {level:9}));
 await build({
   entryPoints: ["src/app.mjs"],
   bundle: true,
@@ -13,9 +19,16 @@ await build({
   minify: true,
   outfile: join(out, "app.js"),
   target: "es2022",
-  // A large object literal makes WebKit compile the entire dictionary as code.
-  // Parse the exact same records as data instead, keeping startup memory lower.
-  plugins: [catalogAsJSON()],
+  plugins: [{
+    name: 'versioned-dictionary',
+    setup(builder) {
+      builder.onLoad({filter: /[\\/]catalog\.mjs$/}, ({path}) => ({
+        contents: `import { loadDictionary } from './catalog-loader.mjs';
+          export default await loadDictionary('${hash}');`,
+        resolveDir: resolve(path, '..'),
+      }));
+    },
+  }],
 });
 await build({
   entryPoints: ['src/bootstrap.mjs'], bundle: true, format: 'esm', minify: true,
