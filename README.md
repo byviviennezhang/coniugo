@@ -108,22 +108,10 @@ For an existing private Expo proxy, the script `scripts/private-expo-verb.mjs` e
 
 ## Credits
 
-Inspired by [Ultimate Italian Conjugation](https://ankiweb.net/shared/info/1891639832) and the [KOFI method](https://www.asiteaboutnothing.net/w_ultimate_italian_conjugation.php), created by **Andy (Lisardo)**. Coniugo uses its own cards and retains these links in **Settings → Credits**.
+Created by **Vivienne Zhang**.
 
-The full Italian collection is imported from Ian Hamlin’s pinned [verb-data](https://github.com/ian-hamlin/verb-data) snapshot. The 686 previously refreshed dictionary tables retain their exact Wiktionary revisions; the remaining tables come from the pinned dataset and have not all been refreshed against today’s dictionary. The adapted bank is CC BY-SA 4.0; its gloss seed is CC BY-SA 3.0. See [data attribution and rebuilding](data/CATALOG-LICENSE.md). Unsupported forms remain empty. All original 1,466 card identities and answer alternatives are preserved.
+- Inspired by Andy (Lisardo)’s [Ultimate Italian Conjugation](https://ankiweb.net/shared/info/1891639832) and [KOFI method](https://www.asiteaboutnothing.net/w_ultimate_italian_conjugation.php).
+- Verbs adapted from Ian Hamlin’s [verb-data](https://github.com/ian-hamlin/verb-data) and Wiktionary contributors. [Sources and licenses](data/CATALOG-LICENSE.md).
+- Italian voice by NVIDIA MagpieTTS (Sofia). Demo music *Electric Checkout* by FrameOne via [ElevenLabs](https://elevenlabs.io/music-marketplace-addendum).
 
-The app foundation is [ItaloVerse](https://github.com/viviennezhangx/italoverse), whose README credits [giorgiomartini0's Hanziverse](https://github.com/giorgiomartini0/hanziverse). Verb keeps its own learning history and does not import the Library's fitted vocabulary weights.
-
-Italian forms were cross-checked against the existing ItaloVerse Morph-it! verb index, with dictionary checks for corpus gaps and irregulars. Morph-it! 0.48 by Marco Baroni and Eros Zanchetta is dual-licensed CC BY-SA 2.0 / LGPL; its original corpus is not distributed in this app. See [Morph-it!](https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it), [bere](https://it.wiktionary.org/wiki/Appendice:Coniugazioni/Italiano/bere) and [volere](https://it.wiktionary.org/wiki/Appendice:Coniugazioni/Italiano/volere). Wikizionario contributor material is CC BY-SA 4.0. This app contains factual inflection forms and links to the dictionary; it does not quote dictionary prose.
-
-## Project attribution
-
-Coniugo was created by **Vivienne Zhang**. The demo uses *Electric Checkout — Bright Funk Product Reveal* by FrameOne and Italian pronunciation from NVIDIA MagpieTTS (Sofia). The music is subject to [ElevenLabs Music Marketplace terms](https://elevenlabs.io/music-marketplace-addendum).
-
-## Documentation license
-
-**Coniugo project documentation © Vivienne Zhang** is licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).
-
-This license covers Vivienne Zhang’s original text in this README and the [A2 guide](docs/A2-GUIDE.md). When sharing or adapting it, credit Vivienne Zhang, link to [Coniugo](https://github.com/viviennezhangx/coniugo) and the license, and indicate any changes. Share adaptations under the same or a compatible license.
-
-This notice excludes app code, artwork, the demo, audio and third-party contributions. The verb bank retains its [separate attribution and license](data/CATALOG-LICENSE.md).
+Original text in this README and the [A2 guide](docs/A2-GUIDE.md) © Vivienne Zhang · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
