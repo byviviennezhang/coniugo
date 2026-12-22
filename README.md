@@ -114,4 +114,8 @@ Created by **Vivienne Zhang**.
 - Verbs adapted from Ian Hamlin’s [verb-data](https://github.com/ian-hamlin/verb-data) and Wiktionary contributors. [Sources and licenses](data/CATALOG-LICENSE.md).
 - Italian voice by NVIDIA MagpieTTS (Sofia). Demo music *Electric Checkout* by FrameOne via [ElevenLabs](https://elevenlabs.io/music-marketplace-addendum).
 
-Original text in this README and the [A2 guide](docs/A2-GUIDE.md) © Vivienne Zhang · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+## License
+
+© 2026 Vivienne Zhang · [MIT](LICENSE) for original and authorized app code · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original documentation and illustrations.
+
+All rights reserved for the Coniugo logo and branding. The demo, [verb data](data/CATALOG-LICENSE.md) and third-party materials retain their own terms.
