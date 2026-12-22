@@ -11,6 +11,8 @@ Practice Italian conjugations one flashcard at a time. Read the person and tense
 - **Again** and **Got it** schedule each form with FSRS. Extra practice leaves review dates intact.
 - Browse 12,825 dictionary entries under **Verbs**. Of these, 12,347 have supported practice forms. Missing forms stay blank.
 
+In **Guide → Congiuntivo presente**, tap **One condition…** to finish the invitation. Regular flashcards keep the single-word layout. The demo adds sentence captions for the walkthrough.
+
 ## What to install
 
 | Where you study | What you need |
@@ -34,7 +36,7 @@ npm test
 npm start
 ```
 
-Open [Coniugo on localhost](http://127.0.0.1:4322). The build bundles the pinned dictionary and writes the web app to `dist/`. The server stores reviews in `private/verb.sqlite`. Set `VERB_DATA_DIR` to isolate a development instance.
+Open [Coniugo on localhost](http://127.0.0.1:4322). The build writes the web app and its separately cached dictionary to `dist/`. Allow the first dictionary download to finish. Updates reuse a verified copy when available. The server stores reviews in `private/verb.sqlite`. Set `VERB_DATA_DIR` to isolate a development instance.
 
 ## Italian pronunciation on an Apple silicon Mac
 
@@ -112,7 +114,7 @@ Italian forms were cross-checked against the existing ItaloVerse Morph-it! verb 
 
 ## Project attribution
 
-Coniugo was created by **Vivienne Zhang**. The demo uses *Pomeriggio a Roma* generated with Eleven Music and Italian pronunciation from NVIDIA MagpieTTS (Sofia). The music is subject to [ElevenLabs Music Terms](https://elevenlabs.io/music-terms).
+Coniugo was created by **Vivienne Zhang**. The demo uses *Electric Checkout — Bright Funk Product Reveal* by FrameOne and Italian pronunciation from NVIDIA MagpieTTS (Sofia). The music is subject to [ElevenLabs Music Marketplace terms](https://elevenlabs.io/music-marketplace-addendum).
 
 ## Documentation license
 
