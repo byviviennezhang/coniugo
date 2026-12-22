@@ -1,0 +1,22 @@
+{
+  "upstream": "https://github.com/ian-hamlin/verb-data",
+  "commit": "219257391a0e72250c472ce1559bbc188c1b8d50",
+  "tablesSource": "https://en.wiktionary.org/w/api.php",
+  "license": "CC BY-SA 4.0",
+  "seedLicense": "CC BY-SA 3.0",
+  "sourceLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Wiktionary contributors; English gloss seed from Ian Hamlin verb-data",
+  "legacyVerbs": 36,
+  "addedVerbs": 12789,
+  "totalVerbs": 12825,
+  "sourceSha256": "98cee78b3e104f8583836406431e9155ace50609b620b70dcea236a488370196",
+  "selectionSha256": "d66ff8c97404097ef08e237da733239edf3132e5eb36ef6e1b32e1f3baa272b8",
+  "overridesSha256": "542c0abe4eb12f878d3fced8c1d6971a03759a9d730102db62ea1fe5bdb331b7",
+  "excluded": {},
+  "libraryEntries": 12825,
+  "fullLibrary": true,
+  "snapshotTablesSource": "https://github.com/ian-hamlin/verb-data/tree/219257391a0e72250c472ce1559bbc188c1b8d50/json/italian",
+  "snapshotTablesLicense": "CC BY-SA 3.0",
+  "refreshedTables": 686,
+  "archiveSha256": "3a020925e6ad3b986de85e93e98085bc364602349ddb38bd9ae59afed1b589da"
+}
