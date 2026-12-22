@@ -1,3 +1,5 @@
+<img align="right" src="public/coniugo-icon-192.png" alt="Coniugo’s C-shaped cornetto" width="112" height="112">
+
 # Coniugo
 
 Practice Italian conjugations one flashcard at a time. Read the person and tense, try the form aloud or type it, then reveal the answer. For example, **lei / lui · passato prossimo** with **andare** gives **è andata / andato**.
