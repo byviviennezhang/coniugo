@@ -15,6 +15,7 @@ import {
 import { newVerbLimits, normalizeSettings, validSettings, automaticPlan, newStudySession, refreshStudySession, continueStudySession, newPracticeSession, answerPractice } from "./study.mjs";
 import { cardCue, personLabel, displayAnswer } from "./presentation.mjs";
 import { rotationMemory, rememberCard } from "./rotation.mjs";
+import { createBrowserVoice } from "./browser-voice.mjs";
 import { createVoicePlayer } from "./voice-player.mjs";
 import { levels, settingsForLevel } from "./levels.mjs";
 import { APPEARANCE_KEY, readAppearance, applyAppearance } from "./appearance.mjs";
@@ -47,7 +48,7 @@ const icons = {
 };
 const icon = (name) =>
   `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name] || ""}</svg>`;
-const voicePlayer = createVoicePlayer({
+const voicePlayer = (__PAGES__ ? createBrowserVoice : createVoicePlayer)({
   onError: (message) => toast(message),
   onState: ({ key, preparing }) => {
     document.querySelectorAll('[data-voice-key]').forEach((button) => {
@@ -77,7 +78,7 @@ let state = {
   ...stored,
 };
 state.settings = normalizeSettings(state.settings);
-let syncReady = false;
+let syncReady = __PAGES__;
 let page = "study",
   search = "",
   verbLimit = 60,
@@ -86,7 +87,7 @@ let page = "study",
   revealed = false,
   typed = "",
   typedResult = null,
-  syncStatus = "Connecting…",
+  syncStatus = __PAGES__ ? "Saved in this browser" : "Connecting…",
   syncing = false,
   syncAgain = false,
   saveFailed = false,
@@ -110,7 +111,7 @@ function persist() {
     saveFailed = false;
   } catch {
     saveFailed = true;
-    toast("Device storage is full. Keep this page open until progress syncs.");
+    toast(__PAGES__ ? "Couldn’t save progress. Export a backup before closing." : "Device storage is full. Keep this page open until progress syncs.");
   }
 }
 function toast(message) {
@@ -132,6 +133,11 @@ function rebuild() {
     );
 }
 async function sync() {
+  if (__PAGES__) {
+    syncStatus = saveFailed ? "Not saved · export a backup" : "Saved in this browser";
+    updateSync();
+    return;
+  }
   if (syncing) {
     syncAgain = true;
     return;
@@ -376,7 +382,7 @@ function stats() {
     .join("")}</div>`;
 }
 function credits() {
-  return `<h2>Credits</h2><section class="credits-section"><h3>Original Anki deck</h3><p>Inspired by <em>Ultimate Italian Conjugation</em> and the KOFI method, created by Andy (Lisardo). Adapted here for A2 practice with a separately maintained verb set.</p><div class="credits-links"><a href="https://ankiweb.net/shared/info/1891639832" target="_blank" rel="noreferrer">Anki deck ↗</a><a href="https://www.asiteaboutnothing.net/w_ultimate_italian_conjugation.php" target="_blank" rel="noreferrer">Lisardo’s manual ↗</a></div></section><section class="credits-section"><h3>Review scheduling</h3><p>ts-fsrs</p></section><section class="credits-section"><h3>Verb bank</h3><p>Complete Italian collection: Ian Hamlin’s verb-data and Wiktionary contributors, CC BY-SA 3.0. Refreshed tables are CC BY-SA 4.0. The source snapshot is pinned to a repository commit; refreshed entries link to their checked page revision. The original forms were cross-checked with Morph-it! by Marco Baroni and Eros Zanchetta, and Wikizionario.</p><div class="credits-links"><a href="https://github.com/ian-hamlin/verb-data" target="_blank" rel="noreferrer">Verb data ↗</a><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0 ↗</a></div><div class="credits-links"><a href="https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it" target="_blank" rel="noreferrer">Morph-it! ↗</a><a href="https://it.wiktionary.org" target="_blank" rel="noreferrer">Wikizionario ↗</a></div></section>`;
+  return `<h2>Credits</h2>${__PAGES__ ? '<div class="credits-links"><a href="https://github.com/byviviennezhang/coniugo" target="_blank" rel="noreferrer">Coniugo by Vivienne Zhang ↗</a><a href="./notices.txt" target="_blank" rel="noreferrer">Licenses ↗</a></div>' : ''}<section class="credits-section"><h3>Original Anki deck</h3><p>Inspired by <em>Ultimate Italian Conjugation</em> and the KOFI method, created by Andy (Lisardo). Adapted here for A2 practice with a separately maintained verb set.</p><div class="credits-links"><a href="https://ankiweb.net/shared/info/1891639832" target="_blank" rel="noreferrer">Anki deck ↗</a><a href="https://www.asiteaboutnothing.net/w_ultimate_italian_conjugation.php" target="_blank" rel="noreferrer">Lisardo’s manual ↗</a></div></section><section class="credits-section"><h3>Review scheduling</h3><p>ts-fsrs</p></section><section class="credits-section"><h3>Verb bank</h3><p>Complete Italian collection: Ian Hamlin’s verb-data and Wiktionary contributors, CC BY-SA 3.0. Refreshed tables are CC BY-SA 4.0. The source snapshot is pinned to a repository commit; refreshed entries link to their checked page revision. The original forms were cross-checked with Morph-it! by Marco Baroni and Eros Zanchetta, and Wikizionario.</p><div class="credits-links"><a href="https://github.com/ian-hamlin/verb-data" target="_blank" rel="noreferrer">Verb data ↗</a><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0 ↗</a></div><div class="credits-links"><a href="https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it" target="_blank" rel="noreferrer">Morph-it! ↗</a><a href="https://it.wiktionary.org" target="_blank" rel="noreferrer">Wikizionario ↗</a></div></section>`;
 }
 function render() {
   voicePlayer.stop();
