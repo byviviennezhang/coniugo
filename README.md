@@ -2,6 +2,8 @@
 
 Practice Italian conjugations one flashcard at a time. Read the person and tense, try the form aloud or type it, then reveal the answer. For example, **lei / lui · passato prossimo** with **andare** gives **è andata / andato**.
 
+**[Try Coniugo ↗](https://byviviennezhang.github.io/coniugo/)** · No sign-up. Progress stays in this browser.
+
 ## Watch the demo
 
 https://github.com/user-attachments/assets/c825c1a0-73ab-4da9-a3d0-0c0152f2dd4f
@@ -15,7 +17,11 @@ https://github.com/user-attachments/assets/c825c1a0-73ab-4da9-a3d0-0c0152f2dd4f
 
 In **Guide → Congiuntivo presente**, tap **One condition…** to finish the invitation. Regular flashcards keep the single-word layout. The demo adds sentence captions for the walkthrough.
 
-## What to install
+## Self-hosting
+
+The browser version uses your device’s Italian speech support. To build it locally, run `npm ci` and `npm run build -- --pages`, then serve `dist/pages` on localhost or HTTPS.
+
+For your own server with review sync and optional Magpie audio, use the setup below.
 
 | Where you study | What you need |
 | --- | --- |
