@@ -2,7 +2,7 @@ import type { ExpoConfig } from "expo/config";
 const config: ExpoConfig = {
   name: "Coniugo",
   slug: "italoverse-verb",
-  version: "1.2.0",
+  version: "0.1.0",
   scheme: "italoverse-verb",
   ...(process.env.EXPO_OWNER ? { owner: process.env.EXPO_OWNER } : {}),
   orientation: "default",
