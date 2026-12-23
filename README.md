@@ -114,6 +114,6 @@ Created by **Vivienne Zhang**.
 
 ## License
 
-Coniugo’s original code, design, documentation and illustrations are licensed under [CC BY 4.0](LICENSE). Please credit [Coniugo by Vivienne Zhang](https://github.com/viviennezhangx/coniugo) © 2026.
+Coniugo’s original code, design, documentation and illustrations are licensed under [CC BY 4.0](LICENSE). Please credit [Coniugo by Vivienne Zhang](https://github.com/byviviennezhang/coniugo) © 2026.
 
 All rights reserved for the Coniugo logo and branding. The demo, [verb data](data/CATALOG-LICENSE.md) and third-party materials retain their own terms.
