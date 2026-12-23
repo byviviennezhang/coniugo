@@ -6,8 +6,6 @@ Practice Italian conjugations one flashcard at a time. Read the person and tense
 
 https://github.com/user-attachments/assets/c825c1a0-73ab-4da9-a3d0-0c0152f2dd4f
 
-[Open the 30-second video separately](https://github.com/viviennezhangx/coniugo/raw/refs/heads/main/docs/Coniugo-Porti-Cornetti.mp4)
-
 ## Study
 
 - Choose A2, B1 or your own mix of tenses. The [A2 guide](docs/A2-GUIDE.md) suggests where to start.
