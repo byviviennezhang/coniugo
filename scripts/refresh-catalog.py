@@ -82,7 +82,7 @@ def fetch(v):
             with REQUEST_LOCK:
                 time.sleep(max(0,1.0-(time.monotonic()-LAST_REQUEST)))
                 LAST_REQUEST=time.monotonic()
-            req=urllib.request.Request(url,headers={'User-Agent':'Coniugo/1.3 (personal Italian study; https://github.com/viviennezhangx/coniugo)'})
+            req=urllib.request.Request(url,headers={'User-Agent':'Coniugo/1.3 (personal Italian study; https://github.com/byviviennezhang/coniugo)'})
             with urllib.request.urlopen(req,timeout=30) as r:data=json.load(r)
             parsed=data.get('parse')
             if not parsed:raise ValueError(str(data.get('error',{}).get('code','missing page')))

@@ -37,7 +37,7 @@ def read_selection():
 def fetch_one(v):
     target=CACHE/(v+'.json')
     if target.exists():return v,json.loads(target.read_text()),None
-    req=urllib.request.Request(f'{BASE}/{v[0]}/{v}.json',headers={'User-Agent':'Coniugo/1.3 (personal Italian study; github.com/viviennezhangx/coniugo)'})
+    req=urllib.request.Request(f'{BASE}/{v[0]}/{v}.json',headers={'User-Agent':'Coniugo/1.3 (personal Italian study; github.com/byviviennezhang/coniugo)'})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req,timeout=25) as r:raw=r.read()
