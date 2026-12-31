@@ -130,6 +130,14 @@ function freshSession(s: State, settings = s.settings): Session | null {
       }
     : null;
 }
+function resumeSelected(s: State): Session | null {
+  if (!s.session) return null;
+  const keep = (card: Card) => s.settings.verbs.includes(card.verb)
+    && s.settings.tenses.includes(card.tense) && s.settings.people.includes(card.person);
+  const filtered = { ...s.session, queue: s.session.queue.filter(keep),
+    pending: (s.session.pending || []).filter(keep) };
+  return refreshSession(filtered, s.progress);
+}
 function initial() {
   let saved: Partial<State> = {};
   try {
@@ -148,7 +156,7 @@ function initial() {
   };
   s.progress = rebuild(s.events);
   s.session = s.session
-    ? refreshSession(s.session, s.progress)
+    ? resumeSelected(s)
     : freshSession(s);
   return s;
 }
@@ -250,7 +258,7 @@ export default function App() {
         next.settingsAt = remote.preferences.at;
       }
       const old = s.session?.queue[0]?.id;
-      next.session = refreshSession(next.session, next.progress);
+      next.session = next.settingsAt !== s.settingsAt ? freshSession(next) : resumeSelected(next);
       if (old !== next.session?.queue[0]?.id) face();
       commit(next);
       setSyncLabel("Saved to Mac mini");
@@ -271,7 +279,7 @@ export default function App() {
     const sub = AppState.addEventListener("change", (mode) => {
       if (mode === "active") {
         const s = live.current;
-        commit({ ...s, session: refreshSession(s.session, s.progress) });
+        commit({ ...s, session: resumeSelected(s) });
         void sync();
       }
     });
@@ -285,7 +293,7 @@ export default function App() {
     const timer = setTimeout(
       () => {
         const s = live.current;
-        const next = refreshSession(s.session, s.progress);
+        const next = resumeSelected(s);
         if (next?.queue[0]?.id !== s.session?.queue[0]?.id) face();
         commit({ ...s, session: next });
       },
@@ -297,6 +305,8 @@ export default function App() {
     const s = live.current,
       nextSession = freshSession(s, settings);
     if (!nextSession) {
+      face();
+      commit({ ...s, session: null });
       Alert.alert(
         "Scheduled for later",
         "These forms are waiting for their FSRS due time. Add more verbs or tenses to keep practising.",
@@ -720,6 +730,10 @@ export default function App() {
                   <Text style={styles.body}>{t.description}</Text>
                   <Text style={styles.example}>{t.example}</Text>
                   <Text style={styles.muted}>{t.translation}</Text>
+                  {t.followUp && <>
+                    <Text style={styles.example}>{t.followUp.example}</Text>
+                    <Text style={styles.muted}>{t.followUp.translation}</Text>
+                  </>}
                   {button(
                     "Practise this tense",
                     () => {
