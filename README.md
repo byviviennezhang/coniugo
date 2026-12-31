@@ -6,11 +6,11 @@ Practice Italian conjugations one flashcard at a time. Read the person and tense
 
 ## Watch the demo
 
-https://github.com/user-attachments/assets/c825c1a0-73ab-4da9-a3d0-0c0152f2dd4f
+https://github.com/user-attachments/assets/ff254b65-b72b-446b-ba19-b8d9485be877
 
 ## Study
 
-- Choose A2, B1 or your own mix of tenses. The [A2 guide](docs/A2-GUIDE.md) suggests where to start.
+- Choose A2, B1 or your own mix of tenses. The [A2 guide](docs/A2-GUIDE.md) suggests where to start. Your tense and person choices apply to reviews and extra practice too.
 - Automatic study introduces three new verbs a day by default. Set the pace from 1 to 30 or pause introductions. Each verb can produce several cards.
 - **Again** and **Got it** schedule each form with FSRS. Extra practice leaves review dates intact.
 - Browse 12,825 dictionary entries under **Verbs**. Of these, 12,347 have supported practice forms. Missing forms stay blank.
