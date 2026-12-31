@@ -46,8 +46,8 @@ test('B1 rotates future, conditional, commands and compound/subjunctive groups o
  }
  for(const t of ['futuro','condizionale','imperativo','trapassato','congiuntivo','anteriore'])assert.ok(encountered.has(t),t);
 });
-test('pausing new verbs pauses new tense introductions too, and changing level never hides due history',()=>{
+test('pausing new verbs pauses new tense introductions too, and changing level filters reviews without losing history',()=>{
  const {events,progress}=ready();const c=makeCards({verbs:['andare'],tenses:['trapassato'],people:[0]})[0];grade(events,progress,c,now-86400000);
  const before=JSON.stringify({events,progress});const s=normalizeSettings({...defaultSettings,newVerbsPerDay:0});const plan=automaticPlan(s,events,progress,now,1000);
- assert.equal(plan.room,0);assert.ok(plan.queue.some(x=>x.id===c.id));assert.equal(JSON.stringify({events,progress}),before);
+ assert.equal(plan.room,0);assert.ok(!plan.queue.some(x=>x.id===c.id));assert.ok(automaticPlan(settingsForLevel(s,"b1"),events,progress,now,1000).queue.some(x=>x.id===c.id));assert.equal(JSON.stringify({events,progress}),before);
 });

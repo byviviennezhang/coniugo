@@ -34,14 +34,15 @@ test("daily intake survives repeated sessions, serialization and duplicate/offli
   assert.ok(tomorrow.queue.some(c => c.verb === "essere" && c.tense === "passato"));
 });
 
-test("all due forms lead even outside the currently selected tense/person or starter list", () => {
+test("due reviews wait until their tense and person are selected again", () => {
   const events = [], progress = {};
   const old = makeCards({ verbs: ["bere"], tenses: ["futuro"], people: [5] })[0];
   grade(events, progress, old, true, now - 86400000);
   const s = { ...settings, tenses: ["imperativo"], people: [1] };
   const plan = automaticPlan(s, events, progress, now);
-  assert.equal(plan.queue[0].id, old.id);
-  assert.equal(plan.queue[1].id, "essere:imperativo:1");
+  assert.deepEqual(plan.queue.map(c => c.id), ["essere:imperativo:1"]);
+  const restored = automaticPlan({...s, tenses:["futuro"], people:[5]},events,progress,now);
+  assert.equal(restored.queue[0].id, old.id);
 });
 
 test("reviews lead while bounded novel intake remains visible despite an old backlog", () => {
@@ -187,4 +188,41 @@ test("extra practice respects chosen forms, paused verbs and custom selection an
   const custom = newPracticeSession({ ...s, studyMode: "custom", verbs: ["partire"] }, progress, now);
   assert.equal(custom.queue.length, 1); assert.equal(custom.queue[0].id, "partire:presente:1");
   assert.equal(newPracticeSession(settings, {}, now).queue.length, 0);
+});
+
+test("a single tense and person restrict due, ahead, pending, extra practice and restored queues", () => {
+  const events = [], progress = {};
+  const cards = makeCards({verbs:["essere","avere"], tenses:["presente","futuro","congiuntivo"], people:[0,1]});
+  for (const card of cards) grade(events, progress, card, false, now - 86400000);
+  const old = newStudySession({...settings, tenses:["presente"]}, events, progress, now);
+  const snapshot = JSON.stringify({events,progress});
+  for (const tense of ["congiuntivo","futuro"]) {
+    const s = {...settings, level:"custom", tenses:[tense], people:[1], newVerbsPerDay:0};
+    const matches = c => c.tense === tense && c.person === 1;
+    for (const round of [automaticPlan(s,events,progress,now), newPracticeSession(s,progress,now),
+      continueStudySession(s,events,progress,now), refreshStudySession(old,s,events,progress,now),
+      refreshStudySession({...old,practice:true},s,events,progress,now),
+      refreshStudySession({...old,autoVersion:1},s,events,progress,now)]) {
+      assert.ok(round.queue.length);
+      assert.ok([...round.queue,...round.pending].every(matches));
+    }
+    const manual = {...s,studyMode:"custom",verbs:["essere"]};
+    const resumed = refreshStudySession({...old,queue:cards,pending:cards},manual,events,progress,now);
+    assert.deepEqual(resumed.queue.map(c=>c.id),["essere:"+tense+":1"]);
+  }
+  assert.equal(JSON.stringify({events,progress}),snapshot);
+});
+test("a new tense can be practised after today's intake without leaking old forms or changing progress", () => {
+  const events=[], progress={};
+  for(const card of makeCards({...settings,verbs:["essere"],tenses:["presente"]}))grade(events,progress,card,true);
+  const before=JSON.stringify(progress);
+  const s={...settings,level:"custom",tenses:["congiuntivo"],people:[1]};
+  const plan=automaticPlan(s,events,progress,now);
+  assert.deepEqual(plan.pending,[]);
+  assert.deepEqual(plan.queue,[]);
+  const extra=continueStudySession(s,events,progress,now);
+  assert.equal(extra.practice,true);
+  assert.deepEqual(extra.queue.map(c=>c.id),["essere:congiuntivo:1"]);
+  assert.deepEqual(refreshStudySession(extra,s,events,progress,now).queue,extra.queue);
+  assert.equal(JSON.stringify(progress),before);
 });
