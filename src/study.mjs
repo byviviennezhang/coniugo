@@ -6,6 +6,10 @@ import { rotationMemory, rememberCard, mixVerbs, scheduledMix } from './rotation
 export const intake = { daily: 6, maxUnpassed: 6, loadBudget: 12, newVerbsPerDay: 3, formsPerVerb: 6, timeZone: "America/Los_Angeles" };
 export const newVerbLimits = Array.from({ length: 31 }, (_, n) => n);
 const introducedCards = progress => Object.keys(progress).map(cardForId).filter(Boolean);
+// Filters apply to every card source. Keep full history for FSRS and daily limits.
+const matchesForm = (s, c) => s.tenses.includes(c.tense) && s.people.includes(c.person);
+const matchesSelection = (s, c) => matchesForm(s, c) &&
+  (s.studyMode === 'auto' ? !s.pausedVerbs.includes(c.verb) : s.verbs.includes(c.verb));
 const verbIds = new Set(verbs.map(v => v.id));
 const dayFormat = new Intl.DateTimeFormat("en-CA", { timeZone: intake.timeZone, year: "numeric", month: "2-digit", day: "2-digit" });
 export const studyDay = now => dayFormat.format(new Date(now));
@@ -43,7 +47,7 @@ export function automaticPlan(settings, events, progress, now = Date.now(), size
   const s = normalizeSettings(settings), paused = new Set(s.pausedVerbs), excluded = new Set(excludeEarly);
   // Build cards only for the learner's history and the next introductions, not
   // the entire dictionary. A larger reference library must not slow every tap.
-  const active = introducedCards(progress).filter(c => !paused.has(c.verb));
+  const active = introducedCards(progress).filter(c => !paused.has(c.verb) && matchesForm(s,c));
   const first = new Map(), firstVerb = new Map(), firstTense = new Map(), passed = new Set(), passedVerbs = new Set();
   for (const event of events) {
     const at = Date.parse(event.at), card = cardForId(event.cardId);
@@ -87,7 +91,7 @@ export function automaticPlan(settings, events, progress, now = Date.now(), size
     if (novelGroups.some(g => g.verb === verb)) continue;
     const allowance = Math.max(0, intake.formsPerVerb - (novelForms.get(verb) || 0));
     if (!allowance) continue;
-    const group = firstGroup(verb, firstTense.get(verb)).slice(0, allowance);
+    const group = firstGroup(verb, selectedTenses.includes(firstTense.get(verb)) ? firstTense.get(verb) : null).slice(0, allowance);
     if (!group.length) continue;
     selectedNovel.add(verb); novelGroups.push({ verb, cards: group, done: novelForms.get(verb) || 0 });
   }
@@ -103,7 +107,7 @@ export function automaticPlan(settings, events, progress, now = Date.now(), size
     if (studyDay(at) === day) {
       familiarIntroducedToday++;
       const key = c.verb + ':' + c.tense;
-      if (!touched.has(key) || at < touched.get(key).at) touched.set(key, { verb: c.verb, tense: c.tense, at });
+      if (matchesForm(s,c) && (!touched.has(key) || at < touched.get(key).at)) touched.set(key, { verb: c.verb, tense: c.tense, at });
     }
   }
   let familiar = [];
@@ -172,10 +176,16 @@ export function newPracticeSession(settings, progress, now = Date.now(), previou
   const s = normalizeSettings(settings), paused = new Set(s.pausedVerbs);
   const known = introducedCards(progress).filter(c => !paused.has(c.verb)
     && (s.studyMode === "auto" || s.verbs.includes(c.verb)));
-  const selected = known.filter(c => s.tenses.includes(c.tense) && s.people.includes(c.person));
+  let selected = known.filter(c => matchesForm(s,c));
+  // After a filter change, practise the requested forms on familiar verbs
+  // without advancing their schedules or introducing additional verbs.
+  if (!selected.length && known.length && s.level === 'custom') {
+    const familiar = [...new Set(known.map(c => c.verb))];
+    selected = makeCards({ ...s, verbs: familiar });
+  }
   const rotation = rotationMemory(previous);
   const recent = new Map(rotation.cards.map((id, i) => [id, i]));
-  const candidates = (selected.length ? selected : known).sort((a,b) => (recent.get(a.id) ?? -1) - (recent.get(b.id) ?? -1)
+  const candidates = selected.sort((a,b) => (recent.get(a.id) ?? -1) - (recent.get(b.id) ?? -1)
     || Date.parse(progress[a.id]?.last_review || 0) - Date.parse(progress[b.id]?.last_review || 0));
   const queue = mixVerbs(candidates, { size: s.size, rotation });
   return { schedulerVersion: 2, practice: true, rotation, queue, pending: [], done: 0, good: 0,
@@ -202,23 +212,25 @@ export function refreshStudySession(session, settings, events, progress, now = D
     const rotation = rotationMemory(session), seen = new Set(session.seen || []);
     const remaining = Math.max(0, s.size - (session.done || 0));
     const plan = newPracticeSession(s, progress, now, { rotation });
-    const allowed = new Set(introducedCards(progress).filter(c => !s.pausedVerbs.includes(c.verb)
-      && (s.studyMode === 'auto' || s.verbs.includes(c.verb))).map(c => c.id));
     const current = session.queue[0];
-    const carry = preserveCurrent && remaining && current && allowed.has(current.id) && !seen.has(current.id);
+    const carry = preserveCurrent && remaining && current && plan.queue.some(c => c.id === current.id) && !seen.has(current.id);
     const candidates = plan.queue.filter(c => !seen.has(c.id) && (!carry || c.id !== current.id));
     const queue = [...(carry ? [current] : []), ...mixVerbs(candidates, { size: Math.max(0, remaining - Number(!!carry)), rotation,
       lastVerb: carry ? current.verb : rotation.verbs.at(-1) })].slice(0, remaining);
     return { ...session, rotation, queue, pending: [], total: (session.done || 0) + queue.length };
   }
-  if (s.studyMode === "custom") return refreshSession(session, progress, now);
+  if (s.studyMode === "custom") {
+    const allowed = c => matchesSelection(s, c);
+    const filtered = { ...session, queue: session.queue.filter(allowed), pending: (session.pending || []).filter(allowed) };
+    return refreshSession(filtered, progress, now);
+  }
   const seen = [...new Set([...(session.seen || []), ...events.filter(e => e.at >= session.startedAt).map(e => e.cardId)])];
   const remaining = Math.max(0, s.size - (session.done || 0));
   const rotation = rotationMemory(session, events);
   const plan = automaticPlan(s, events, progress, now, remaining, seen, rotation, session.done || 0);
   const current = session.queue[0], migrating = session.autoVersion !== 4;
   // A legacy session keeps only its active unanswered card, not its old unrestricted intake.
-  const carry = preserveCurrent && remaining > 0 && current && !s.pausedVerbs.includes(current.verb)
+  const carry = preserveCurrent && remaining > 0 && current && matchesSelection(s,current)
     && !seen.includes(current.id) && eligibleForPractice(current, progress, now)
     && (plan.queue.some(c => c.id === current.id) || !!progress[current.id] || ((migrating || session.carryId === current.id) && !progress[current.id]));
   const queue = carry ? [current, ...plan.queue.filter(c => c.id !== current.id)].slice(0, remaining) : plan.queue;

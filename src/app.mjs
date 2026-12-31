@@ -243,7 +243,7 @@ function startSession(options = {}) {
     openSettings();
     return;
   }
-  state.session = (options.continue ? continueStudySession : newStudySession)(state.settings, state.events, state.progress, Date.now(), state.session);
+  state.session = ((options.continue || state.settings.level === 'custom') ? continueStudySession : newStudySession)(state.settings, state.events, state.progress, Date.now(), state.session);
   revealed = false;
   typed = "";
   typedResult = null;
